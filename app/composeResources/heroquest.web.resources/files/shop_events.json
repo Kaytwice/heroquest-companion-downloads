@@ -1,0 +1,55 @@
+[
+	{
+		"name": "Tag der Axt",
+		"description": "Äxte sind heute 20 % günstiger!",
+		"type": "discount",
+		"matchField": "itemName",
+		"matchValue": "Axe",
+		"modifier": 0.8,
+		"enabled": false
+	},
+	{
+		"name": "Gier der Händler",
+		"description": "Alles ist heute teurer – +20 % auf alle Preise.",
+		"type": "markup",
+		"modifier": 1.2,
+		"enabled": false
+	},
+	{
+		"name": "Zufallsmarkt",
+		"description": "Heute werden alle Preise zufällig zwischen -30 % und +30 % verändert.",
+		"type": "random",
+		"enabled": false
+	},
+	{
+		"name": "Zauberhafte Inflation",
+		"description": "Alle Preise sind heute doppelt so hoch. Außer du glaubst fest an Magie.",
+		"type": "markup",
+		"modifier": 2.0,
+		"enabled": false
+	},
+	{
+		"name": "Verkleidungstag",
+		"description": "Alle Kartenbilder sind heute vertauscht – viel Glück beim Einkaufen!",
+		"type": "visual_shuffle",
+		"enabled": false
+	},
+	{
+		"name": "Alle Macht den Elfen",
+		"description": "Elfen-Gegenstände sind heute 10 % günstiger!",
+		"type": "discount",
+		"matchField": "itemName",
+		"matchValue": "Elven",
+		"modifier": 0.9,
+		"enabled": false
+	},
+	{
+		"name": "Zwergische Entwicklungshilfe",
+		"description": "Zwergen-Gegenstände sind heute 10 % günstiger!",
+		"type": "discount",
+		"matchField": "itemName",
+		"matchValue": "Dwarf",
+		"modifier": 0.9,
+		"enabled": false
+	}
+]
