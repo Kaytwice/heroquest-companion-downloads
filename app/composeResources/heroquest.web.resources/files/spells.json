@@ -1,0 +1,551 @@
+{
+	"spells": [
+		{
+			"id": "ball_of_flame",
+			"school": "fire",
+			"name_de": "Feuerkugel",
+			"name_en": "Ball of Flame",
+			"text_de": "Ein Monster in Sichtlinie erleidet 2 Punkte Schaden. Es würfelt mit 2 W6; jede 5 oder 6 verringert den Schaden um 1.",
+			"text_en": "One monster in line of sight suffers 2 Body Points of damage. It rolls 2 dice; each 5 or 6 reduces the damage by 1."
+		},
+		{
+			"id": "fire_of_wrath",
+			"school": "fire",
+			"name_de": "Flammende Wut",
+			"name_en": "Fire of Wrath",
+			"text_de": "Ein Monster in Sichtlinie erleidet 1 Punkt Schaden. Würfelt es mit 1 W6 eine 5 oder 6, bleibt es unverletzt.",
+			"text_en": "One monster in line of sight suffers 1 Body Point of damage. If it rolls a 5 or 6 on one die, it takes no damage."
+		},
+		{
+			"id": "courage",
+			"school": "fire",
+			"name_de": "Tapferkeit",
+			"name_en": "Courage",
+			"text_de": "Du oder ein Held in Sichtlinie würfelt beim nächsten Angriff mit 2 Angriffswürfeln mehr. Der Zauber endet, sobald kein Monster mehr in Sichtlinie ist.",
+			"text_en": "You or one hero in line of sight rolls 2 extra combat dice on the next attack. The spell ends as soon as no monster is in line of sight."
+		},
+		{
+			"id": "water_of_healing",
+			"school": "water",
+			"name_de": "Heilwasser",
+			"name_en": "Water of Healing",
+			"text_de": "Du oder ein Held in Sichtlinie erhält bis zu 4 Körperkraftpunkte zurück, höchstens bis zum Startwert.",
+			"text_en": "You or one hero in line of sight regains up to 4 Body Points, but not above the starting value."
+		},
+		{
+			"id": "veil_of_mist",
+			"school": "water",
+			"name_de": "Nebelschleier",
+			"name_en": "Veil of Mist",
+			"text_de": "Du oder ein Held in Sichtlinie darf sich im nächsten Zug durch Felder mit Monstern bewegen.",
+			"text_en": "You or one hero in line of sight may move through squares occupied by monsters on the next turn."
+		},
+		{
+			"id": "sleep",
+			"school": "water",
+			"name_de": "Schlafzauber",
+			"name_en": "Sleep",
+			"text_de": "Ein Monster in Sichtlinie schläft ein: Es kann sich weder bewegen noch angreifen oder verteidigen. Sofort und in jedem seiner späteren Züge würfelt es 1 W6 je Intelligenzpunkt; bei einer 6 erwacht es. Wirkt nicht auf Monster ohne Intelligenz.",
+			"text_en": "One monster in line of sight falls asleep: it cannot move, attack or defend. Immediately and on each of its later turns it rolls one die per Mind Point; on a 6 it wakes up. No effect on monsters with 0 Mind Points."
+		},
+		{
+			"id": "genie",
+			"school": "air",
+			"name_de": "Flaschengeist",
+			"name_en": "Genie",
+			"text_de": "Öffnet eine beliebige Tür und enthüllt, was dahinter liegt – oder greift ein Monster in Sichtlinie mit 5 Angriffswürfeln an.",
+			"text_en": "Opens any door and reveals what lies beyond it, or attacks one monster in line of sight with 5 combat dice."
+		},
+		{
+			"id": "tempest",
+			"school": "air",
+			"name_de": "Unwetter",
+			"name_en": "Tempest",
+			"text_de": "Ein Monster in Sichtlinie setzt seinen nächsten Zug aus.",
+			"text_en": "One monster in line of sight misses its next turn."
+		},
+		{
+			"id": "swift_wind",
+			"school": "air",
+			"name_de": "Rückenwind",
+			"name_en": "Swift Wind",
+			"text_de": "Du oder ein Held in Sichtlinie würfelt beim nächsten Bewegungswurf mit doppelt so vielen Würfeln.",
+			"text_en": "You or one hero in line of sight rolls twice as many dice on the next movement roll."
+		},
+		{
+			"id": "pass_through_rock",
+			"school": "earth",
+			"name_de": "Durch die Wand",
+			"name_en": "Pass Through Rock",
+			"text_de": "Du oder ein Held in Sichtlinie darf sich im nächsten Zug durch Wände bewegen.",
+			"text_en": "You or one hero in line of sight may move through walls on the next turn."
+		},
+		{
+			"id": "heal_body",
+			"school": "earth",
+			"name_de": "Heilzauber",
+			"name_en": "Heal Body",
+			"text_de": "Du oder ein Held in Sichtlinie erhält bis zu 4 Körperkraftpunkte zurück, höchstens bis zum Startwert.",
+			"text_en": "You or one hero in line of sight regains up to 4 Body Points, but not above the starting value."
+		},
+		{
+			"id": "rock_skin",
+			"school": "earth",
+			"name_de": "Granithaut",
+			"name_en": "Rock Skin",
+			"text_de": "Du oder ein Held in Sichtlinie würfelt bei jeder Verteidigung mit 1 Verteidigungswürfel mehr. Der Zauber endet, sobald der Held Schaden erleidet.",
+			"text_en": "You or one hero in line of sight rolls 1 extra defend die on every defence. The spell ends as soon as that hero suffers damage."
+		},
+		{
+			"id": "stone_barrier",
+			"school": "protective",
+			"name_de": "Steinsperre",
+			"name_en": "Stone Barrier",
+			"text_de": "Errichte einen Steinwall auf 2 freien Feldern. Der Wall hat 1 Körperkraftpunkt und verteidigt mit 6 Würfeln.",
+			"text_en": "Raise a stone wall on 2 empty squares. The wall has 1 Body Point and defends with 6 dice."
+		},
+		{
+			"id": "invisibility",
+			"school": "protective",
+			"name_de": "Unsichtbarkeit",
+			"name_en": "Invisibility",
+			"text_de": "Du bist bis zum Beginn deines nächsten Zugs unsichtbar. Solange kannst du weder angreifen noch angegriffen werden und bist immun gegen Zauber.",
+			"text_en": "You are invisible until the start of your next turn. Until then you cannot attack or be attacked, and you are immune to spells."
+		},
+		{
+			"id": "forget",
+			"school": "protective",
+			"name_de": "Vergessen",
+			"name_en": "Forget",
+			"text_de": "Ein Zauberwirker in Sichtlinie verliert eine zufällige Zauberkarte.",
+			"text_en": "One spellcaster in line of sight loses a random spell card."
+		},
+		{
+			"id": "treasure_trove",
+			"school": "seeker",
+			"name_de": "Schatzvermehrung",
+			"name_en": "Treasure Trove",
+			"text_de": "Ziehe 3 statt 1 Schatzkarte. Mische die Karten, die du nicht behalten willst, zurück in den Stapel.",
+			"text_en": "Draw 3 Treasure cards instead of 1. Shuffle the ones you do not want to keep back into the deck."
+		},
+		{
+			"id": "glimpse_of_the_future",
+			"school": "seeker",
+			"name_de": "Blick in die Zukunft",
+			"name_en": "Glimpse of the Future",
+			"text_de": "Jederzeit einsetzbar, ohne eine Aktion zu verbrauchen: Du darfst alle Würfel eines beliebigen Wurfs neu werfen.",
+			"text_en": "Can be cast at any time without using an action: you may reroll all dice of any one roll."
+		},
+		{
+			"id": "clairvoyance",
+			"school": "seeker",
+			"name_de": "Hellsehen",
+			"name_en": "Clairvoyance",
+			"text_de": "Zargon muss einen Raum deiner Wahl samt Inhalt aufdecken.",
+			"text_en": "Zargon must reveal a room of your choice and everything in it."
+		},
+		{
+			"id": "night_arrows",
+			"school": "night",
+			"name_de": "Nachtpfeile",
+			"name_en": "Night Arrows",
+			"text_de": "Greift ein Monster in Sichtlinie mit 2 Angriffswürfeln an. Das Monster verteidigt mit so vielen Würfeln, wie es Intelligenzpunkte hat.",
+			"text_en": "Attacks one monster in line of sight with 2 combat dice. The monster defends with as many dice as it has Mind Points."
+		},
+		{
+			"id": "chains_of_darkness",
+			"school": "night",
+			"name_de": "Ketten der Finsternis",
+			"name_en": "Chains of Darkness",
+			"text_de": "Ein Monster in Sichtlinie kann sich weder bewegen noch angreifen. Verteidigen und Zaubern bleiben möglich.",
+			"text_en": "One monster in line of sight can neither move nor attack. It can still defend and cast spells."
+		},
+		{
+			"id": "shadow_hideout",
+			"school": "night",
+			"name_de": "Schattenversteck",
+			"name_en": "Shadow Hideout",
+			"text_de": "Platziere ein Schattenversteck; es unterbricht die Sichtlinie. Figuren darauf können weder angreifen noch angegriffen werden. Der Zauber endet nach 3 Runden.",
+			"text_en": "Place a shadow hideout; it blocks line of sight. Figures on it can neither attack nor be attacked. The spell ends after 3 rounds."
+		},
+		{
+			"id": "mirror_image",
+			"school": "elven",
+			"name_de": "Doppelbild",
+			"name_en": "Mirror Image",
+			"text_de": "Du oder ein Held in Sichtlinie erhält ein Trugbild. Ein Angriff auf ihn trifft nur, wenn zusätzlich 1 W6 eine 4, 5 oder 6 zeigt. Der Zauber endet, sobald kein Monster mehr in seiner Sichtlinie ist.",
+			"text_en": "You or one hero in line of sight gains an illusory double. An attack against that hero only hits if one die also shows 4, 5 or 6. The spell ends as soon as no monster is in the hero's line of sight."
+		},
+		{
+			"id": "hypnotic_fire",
+			"school": "elven",
+			"name_de": "Hypnotisches Feuer",
+			"name_en": "Hypnotic Fire",
+			"text_de": "Jede andere Figur im selben Raum oder Gang würfelt 1 W6. Ist das Ergebnis höher als ihre Intelligenz, ist sie 3 Runden lang gelähmt: keine Bewegung, kein Angriff, keine Verteidigung. Wirkt nicht auf Monster ohne Intelligenz.",
+			"text_en": "Every other figure in the same room or corridor rolls one die. If the result is higher than its Mind Points, it is paralysed for 3 rounds: no moving, attacking or defending. No effect on monsters with 0 Mind Points."
+		},
+		{
+			"id": "time_stop",
+			"school": "elven",
+			"name_de": "Zeitsperre",
+			"name_en": "Time Stop",
+			"text_de": "Du oder ein Held in Sichtlinie führt sofort einen weiteren Zug aus; für alle anderen steht die Zeit still.",
+			"text_en": "You or one hero in line of sight immediately takes another turn; time stands still for everyone else."
+		},
+		{
+			"id": "deep_sleep",
+			"school": "elven",
+			"name_de": "Tiefschlaf",
+			"name_en": "Deep Sleep",
+			"text_de": "Ein Monster in Sichtlinie mit 1 bis 3 Intelligenzpunkten schläft ein und kann sich nicht verteidigen.",
+			"text_en": "One monster in line of sight with 1 to 3 Mind Points falls asleep and cannot defend."
+		},
+		{
+			"id": "warp_wood",
+			"school": "elven",
+			"name_de": "Holzverformung",
+			"name_en": "Warp Wood",
+			"text_de": "Macht jede Waffe aus Holz unbrauchbar.",
+			"text_en": "Makes every wooden weapon useless."
+		},
+		{
+			"id": "slow",
+			"school": "elven",
+			"name_de": "Verlangsamung",
+			"name_en": "Slow",
+			"text_de": "Ein Monster in Sichtlinie bewegt sich nur noch 1 Feld pro Zug und greift und verteidigt mit nur 1 Würfel. Der Zauber endet, wenn das Monster stirbt oder außer Sicht gerät.",
+			"text_en": "One monster in line of sight moves only 1 square per turn and attacks and defends with only 1 die. The spell ends when the monster dies or leaves line of sight."
+		},
+		{
+			"id": "vanish",
+			"school": "elven",
+			"name_de": "Verschwinden",
+			"name_en": "Vanish",
+			"text_de": "Du oder ein Held in Sichtlinie bewegt sich unsichtbar, solange der Bewegungswurf 8 oder weniger zeigt; bei 9 oder mehr endet der Zauber. Währenddessen darf er sich nur bewegen und Türen öffnen.",
+			"text_en": "You or one hero in line of sight moves invisibly as long as the movement roll is 8 or less; on 9 or more the spell ends. Meanwhile the hero may only move and open doors."
+		},
+		{
+			"id": "fear",
+			"school": "witchcraft",
+			"name_de": "Angst",
+			"name_en": "Fear",
+			"text_de": "Ein Monster in Sichtlinie greift nur noch mit 1 Angriffswürfel an. Ab seinem nächsten Zug würfelt es 1 W6 je Intelligenzpunkt; bei einer 6 ist der Zauber gebrochen. Wirkt nicht auf Monster ohne Intelligenz.",
+			"text_en": "One monster in line of sight attacks with only 1 combat die. From its next turn on it rolls one die per Mind Point; on a 6 the spell is broken. No effect on monsters with 0 Mind Points."
+		},
+		{
+			"id": "demon_form",
+			"school": "witchcraft",
+			"name_de": "Dämonenform",
+			"name_en": "Demon Form",
+			"text_de": "Solange der Zauber wirkt, würfelst du mit 1 Angriffswürfel mehr und Fallgruben wirken nicht auf dich. Er endet, sobald du Schaden erleidest. Besiegst du ein Monster, kannst du ihn erneut wirken.",
+			"text_en": "While the spell lasts you roll 1 extra combat die and pit traps do not affect you. It ends as soon as you suffer damage. When you defeat a monster, you may cast it again.",
+			"ends_on_damage": true,
+			"recharge": "monster_defeated"
+		},
+		{
+			"id": "dark_wings",
+			"school": "witchcraft",
+			"name_de": "Dunkelflügel",
+			"name_en": "Dark Wings",
+			"text_de": "Wirke diesen Zauber im Zug eines Monsters, nachdem du Schaden erlitten hast: Der Schaden entfällt und du bewegst dich auf ein freies Feld in Sichtlinie.",
+			"text_en": "Cast this spell during a monster's turn after you have suffered damage: ignore the damage and move to an empty square in line of sight."
+		},
+		{
+			"id": "shapeshift",
+			"school": "nature",
+			"name_de": "Gestaltwandel",
+			"name_en": "Shapeshift",
+			"text_de": "Solange der Zauber wirkt, würfelst du mit 1 Verteidigungswürfel mehr und gegen benachbarte Gegner mit 1 Angriffswürfel mehr. Er endet, sobald du Schaden erleidest. Hast du wieder volle Körperkraft, kannst du ihn erneut wirken.",
+			"text_en": "While the spell lasts you roll 1 extra defend die and, against adjacent enemies, 1 extra combat die. It ends as soon as you suffer damage. Once you are back at full Body Points, you may cast it again.",
+			"ends_on_damage": true,
+			"recharge": "full_body"
+		},
+		{
+			"id": "vitality",
+			"school": "nature",
+			"name_de": "Lebenskraft",
+			"name_en": "Vitality",
+			"text_de": "Du oder ein Held in Sichtlinie erhält bis zu 4 Körperkraftpunkte zurück, höchstens bis zum Startwert.",
+			"text_en": "You or one hero in line of sight regains up to 4 Body Points, but not above the starting value."
+		},
+		{
+			"id": "fairy",
+			"school": "nature",
+			"name_de": "Fee",
+			"name_en": "Fairy",
+			"text_de": "Heile einen Helden in Sichtlinie um 2 Körperkraftpunkte – oder enthülle alle Fallen und Geheimtüren, die du sehen kannst.",
+			"text_en": "Heal one hero in line of sight by 2 Body Points, or reveal all traps and secret doors you can see."
+		},
+		{
+			"id": "healing_draught",
+			"school": "life",
+			"name_de": "Heiltrank",
+			"name_en": "Healing Draught",
+			"text_de": "Du oder ein Held in Sichtlinie erhält bis zu 3 Körperkraftpunkte zurück, höchstens bis zum Startwert.",
+			"text_en": "You or one hero in line of sight regains up to 3 Body Points, but not above the starting value."
+		},
+		{
+			"id": "healing_herbs",
+			"school": "life",
+			"name_de": "Heilkräuter",
+			"name_en": "Healing Herbs",
+			"text_de": "Ein Held in Sichtlinie erhält bis zu 2 Körperkraftpunkte zurück, höchstens bis zum Startwert.",
+			"text_en": "One hero in line of sight regains up to 2 Body Points, but not above the starting value."
+		},
+		{
+			"id": "holy_grail",
+			"school": "life",
+			"name_de": "Heiliger Gral",
+			"name_en": "Holy Grail",
+			"text_de": "Ein gefallener Held kehrt ins Leben zurück und hat danach 4 Körperkraftpunkte.",
+			"text_en": "A fallen hero returns to life with 4 Body Points."
+		},
+		{
+			"id": "bone_spear",
+			"school": "necromancy",
+			"name_de": "Knochenspeer",
+			"name_en": "Bone Spear",
+			"text_de": "Formt aus den Knochen einer Leiche ein Geschoss und greift ein Ziel in Reichweite mit 4 Angriffswürfeln an. Die Leiche ist verbraucht. Die Karte wird nicht abgelegt.",
+			"text_en": "Forms a projectile from the bones of a corpse and attacks one target in range with 4 combat dice. The corpse is used up. This card is not discarded.",
+			"uses": "unlimited",
+			"cost_corpses": 1
+		},
+		{
+			"id": "skeleton_army",
+			"school": "necromancy",
+			"name_de": "Skelettarmee",
+			"name_en": "Skeleton Army",
+			"text_de": "Beschwört sofort 2 Skelettkrieger, ohne Leichen. Sind schon Diener beschworen, entstehen nur so viele, wie die Höchstzahl erlaubt.",
+			"text_en": "Immediately summons 2 Skeleton Warriors without needing corpses. If minions are already summoned, only as many appear as the maximum allows.",
+			"requires_item": ["bone_sickle"],
+			"uses": "once"
+		},
+		{
+			"id": "curse_of_weakness",
+			"school": "necromancy",
+			"name_de": "Fluch der Schwäche",
+			"name_en": "Curse of Weakness",
+			"text_de": "Ein Gegner verliert für 2 Runden 1 Angriffswürfel und 1 Verteidigungswürfel.",
+			"text_en": "One enemy loses 1 combat die in attack and 1 in defence for 2 turns.",
+			"requires_item": ["bone_sickle"],
+			"uses": "once"
+		},
+		{
+			"id": "shadow_cloak",
+			"school": "necromancy",
+			"name_de": "Schattenmantel",
+			"name_en": "Shadow Cloak",
+			"text_de": "Du bist 1 Runde lang nicht angreifbar. Deine Diener kommen sofort an deine Seite und dürfen sich bis zur nächsten Runde nicht von dir entfernen. In der folgenden Runde schützen sie dich: Solange Diener auf dem Feld sind, werden Angriffe gegen dich so abgehandelt, als wäre ein Diener angegriffen worden.",
+			"text_en": "You cannot be attacked for 1 turn. Your minions instantly move to your side and may not leave you until the next turn. In the following turn they protect you: while minions are on the board, attacks against you are resolved as if a minion had been attacked.",
+			"requires_item": ["bone_shield"],
+			"uses": "once"
+		},
+		{
+			"id": "bone_prison",
+			"school": "necromancy",
+			"name_de": "Knochengefängnis",
+			"name_en": "Bone Prison",
+			"text_de": "Sperrt einen Gegner ein: Er kann weder ziehen noch angreifen, verteidigt sich aber normal. In seinem Zug muss er das Gefängnis angreifen; würfelt er einen Totenkopf, bricht es und er ist frei.",
+			"text_en": "Imprisons one enemy: it can neither move nor attack, but defends normally. On its turn it must attack the prison; if it rolls a skull, the prison breaks and it is free.",
+			"requires_item": ["bone_shield"],
+			"uses": "once"
+		},
+		{
+			"id": "soul_harvest",
+			"school": "necromancy",
+			"name_de": "Seelenernte",
+			"name_en": "Soul Harvest",
+			"text_de": "Greift einen Gegner mit 2 Angriffswürfeln an. Je verursachtem Körperkraftpunkt Schaden erhältst du 1 Körperkraftpunkt zurück; stirbt der Gegner durch den Zauber, 1 weiteren.",
+			"text_en": "Attacks one enemy with 2 combat dice. You regain 1 Body Point for each Body Point of damage dealt, and 1 more if the enemy dies from the spell.",
+			"requires_item": ["ritual_dagger"],
+			"uses": "once"
+		},
+		{
+			"id": "dark_healing",
+			"school": "necromancy",
+			"name_de": "Dunkle Heilung",
+			"name_en": "Dark Healing",
+			"text_de": "Opfert einen oder mehrere deiner beschworenen Diener. Je geopfertem Diener erhältst du 1 Körperkraftpunkt zurück.",
+			"text_en": "Sacrifices one or more of your summoned minions. You regain 1 Body Point for each minion sacrificed.",
+			"requires_item": ["ritual_dagger"],
+			"uses": "unlimited",
+			"cost_minions": 1
+		},
+		{
+			"id": "bone_golem",
+			"school": "necromancy",
+			"name_de": "Knochengolem",
+			"name_en": "Bone Golem",
+			"text_de": "Erhebt aus zwei Leichen einen Knochengolem (5 Bewegung, 3 Angriff, 3 Verteidigung, 2 Körperkraft). Er zählt nicht zur Diener-Höchstzahl; du kannst nur einen Golem haben. Er darf sich höchstens 6 Felder von dir entfernen.",
+			"text_en": "Raises a Bone Golem from two corpses (5 movement, 3 attack, 3 defence, 2 Body Points). It does not count towards your minion limit; you can only have one golem. It may move at most 6 squares away from you.",
+			"requires_item": ["corpse_scythe"],
+			"uses": "unlimited",
+			"cost_corpses": 2
+		},
+		{
+			"id": "corpse_explosion",
+			"school": "necromancy",
+			"name_de": "Leichenexplosion",
+			"name_en": "Corpse Explosion",
+			"text_de": "Opfert einen beschworenen Diener und lässt ihn explodieren. Alle Gegner und Helden im Umkreis von 2 Feldern verlieren 2 Körperkraftpunkte. Der Diener hinterlässt keine Leiche.",
+			"text_en": "Sacrifices one summoned minion and makes it explode. All enemies and heroes within 2 squares lose 2 Body Points. The minion leaves no corpse.",
+			"requires_item": ["corpse_scythe"],
+			"uses": "once",
+			"cost_minions": 1
+		}
+	],
+	"scrolls": [
+		{
+			"id": "scroll_healing",
+			"name_de": "Schriftrolle der Heilung",
+			"name_en": "Scroll of Healing",
+			"text_de": "Ein Held erhält bis zu 4 Körperkraftpunkte zurück, höchstens bis zum Startwert.",
+			"text_en": "One hero regains up to 4 Body Points, but not above the starting value.",
+			"price": 400
+		},
+		{
+			"id": "scroll_lightning_bolt",
+			"name_de": "Blitzstrahl",
+			"name_en": "Lightning Bolt",
+			"text_de": "Blitz in gerader oder diagonaler Linie bis zu einer Wand oder geschlossenen Tür; jeder Held und jedes Monster auf dem Weg verliert 2 Körperkraftpunkte.",
+			"text_en": "A bolt in a straight or diagonal line up to a wall or closed door; every hero and monster in its path loses 2 Body Points.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_pass_through_rock",
+			"name_de": "Durch-die-Wand-Zauber",
+			"name_en": "Pass Through Rock",
+			"text_de": "Ein Held darf im nächsten Zug so viele Wände durchqueren, wie er Felder würfelt. Endet sein Zug in massivem Gestein (schattierte Bereiche), ist er für immer gefangen.",
+			"text_en": "One hero may move through walls on their next turn, as far as the movement roll allows. Ending the turn inside solid rock (shaded areas) traps them forever.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_ice_storm",
+			"name_de": "Eissturm",
+			"name_en": "Ice Storm",
+			"text_de": "Schneesturm auf 2 × 2 Feldern: Jedes Monster und jeder Held darin wird einzeln mit 3 Kampfwürfeln angegriffen und darf sich verteidigen. Nicht in Fluren.",
+			"text_en": "A blizzard on a 2 × 2 area: every monster and hero in it is attacked separately with 3 combat dice and may defend. Not in corridors.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_ball_of_flame",
+			"name_de": "Feuerkugel",
+			"name_en": "Ball of Flame",
+			"text_de": "Ein Monster in Sichtlinie erleidet 2 Punkte Schaden. Es würfelt mit 2 W6; jede 5 oder 6 verringert den Schaden um 1.",
+			"text_en": "One monster in line of sight suffers 2 Body Points of damage. It rolls 2 dice; each 5 or 6 reduces the damage by 1.",
+			"deck": 2
+		},
+		{
+			"id": "scroll_fire_of_wrath",
+			"name_de": "Flammende Wut",
+			"name_en": "Fire of Wrath",
+			"text_de": "Ein Monster in Sichtlinie erleidet 1 Punkt Schaden. Würfelt es mit 1 W6 eine 5 oder 6, bleibt es unverletzt.",
+			"text_en": "One monster in line of sight suffers 1 Body Point of damage. If it rolls a 5 or 6 on one die, it takes no damage.",
+			"deck": 3
+		},
+		{
+			"id": "scroll_genie",
+			"name_de": "Flaschengeist",
+			"name_en": "Genie",
+			"text_de": "Öffnet eine beliebige Tür und enthüllt, was dahinter liegt – oder greift ein Monster in Sichtlinie mit 5 Angriffswürfeln an.",
+			"text_en": "Opens any door and reveals what lies beyond it, or attacks one monster in line of sight with 5 combat dice.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_rock_skin",
+			"price": 500,
+			"name_de": "Granithaut",
+			"name_en": "Rock Skin",
+			"text_de": "Du oder ein Held in Sichtlinie würfelt bei jeder Verteidigung mit 1 Verteidigungswürfel mehr. Der Zauber endet, sobald der Held Schaden erleidet.",
+			"text_en": "You or one hero in line of sight rolls 1 extra defend die on every defence. The spell ends as soon as that hero suffers damage.",
+			"deck": 2
+		},
+		{
+			"id": "scroll_water_of_healing",
+			"name_de": "Heilwasser",
+			"name_en": "Water of Healing",
+			"text_de": "Du oder ein Held in Sichtlinie erhält bis zu 4 Körperkraftpunkte zurück, höchstens bis zum Startwert.",
+			"text_en": "You or one hero in line of sight regains up to 4 Body Points, but not above the starting value.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_heal_body",
+			"name_de": "Heilzauber",
+			"name_en": "Heal Body",
+			"text_de": "Du oder ein Held in Sichtlinie erhält bis zu 4 Körperkraftpunkte zurück, höchstens bis zum Startwert.",
+			"text_en": "You or one hero in line of sight regains up to 4 Body Points, but not above the starting value.",
+			"deck": 3
+		},
+		{
+			"id": "scroll_chill",
+			"name_de": "Kältezauber",
+			"name_en": "Chill",
+			"text_de": "Ein angrenzendes Monster (nicht diagonal) verliert 1 Körperkraftpunkt und darf sich nicht verteidigen.",
+			"text_en": "One adjacent monster (not diagonal) loses 1 Body Point and may not defend.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_psychic_recovery",
+			"price": 300,
+			"name_de": "Psychische Genesung",
+			"name_en": "Psychic Recovery",
+			"text_de": "Der Anwender oder ein Held seiner Wahl erhält alle verlorenen Intelligenzpunkte zurück.",
+			"text_en": "The caster or a hero of their choice regains all lost Mind Points.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_treasure_without_fate",
+			"name_de": "Schatz ohne Schicksal",
+			"name_en": "Treasure Without Fate",
+			"text_de": "Ein Held darf Schatzkarten ziehen und eine Truhe öffnen und dabei wandernde Monster, Gefahren und Fallen ignorieren.",
+			"text_en": "One hero may draw treasure cards and open a chest, ignoring wandering monsters, hazards and traps while doing so.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_sleep",
+			"price": 600,
+			"name_de": "Schlafzauber",
+			"name_en": "Sleep",
+			"text_de": "Ein Monster in Sichtlinie schläft ein: Es kann sich weder bewegen noch angreifen oder verteidigen. Sofort und in jedem seiner späteren Züge würfelt es 1 W6 je Intelligenzpunkt; bei einer 6 erwacht es. Wirkt nicht auf Monster ohne Intelligenz.",
+			"text_en": "One monster in line of sight falls asleep: it cannot move, attack or defend. Immediately and on each of its later turns it rolls one die per Mind Point; on a 6 it wakes up. No effect on monsters with 0 Mind Points.",
+			"deck": 1
+		},
+		{
+			"id": "scroll_courage",
+			"price": 450,
+			"name_de": "Tapferkeit",
+			"name_en": "Courage",
+			"text_de": "Du oder ein Held in Sichtlinie würfelt beim nächsten Angriff mit 2 Angriffswürfeln mehr. Der Zauber endet, sobald kein Monster mehr in Sichtlinie ist.",
+			"text_en": "You or one hero in line of sight rolls 2 extra combat dice on the next attack. The spell ends as soon as no monster is in line of sight.",
+			"deck": 3
+		},
+		{
+			"id": "scroll_tempest",
+			"name_de": "Unwetter",
+			"name_en": "Tempest",
+			"text_de": "Ein Monster in Sichtlinie setzt seinen nächsten Zug aus.",
+			"text_en": "One monster in line of sight misses its next turn.",
+			"deck": 2
+		},
+		{
+			"id": "scroll_warmth",
+			"price": 300,
+			"name_de": "Wärme",
+			"name_en": "Warmth",
+			"text_de": "Heilende Wärme für den Anwender oder einen Helden seiner Wahl: bis zu 3 Körperkraftpunkte zurück.",
+			"text_en": "Healing warmth for the caster or a hero of their choice: up to 3 Body Points back.",
+			"deck": 1
+		}
+	],
+	"schools": [
+		{
+			"school": "protective"
+		},
+		{
+			"school": "seeker"
+		},
+		{
+			"school": "night"
+		}
+	]
+}
