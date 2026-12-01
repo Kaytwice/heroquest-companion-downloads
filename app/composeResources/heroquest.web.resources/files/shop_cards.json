@@ -1,0 +1,3288 @@
+{
+  "mappingVersion": "4.5",
+  "cards": [
+    {
+      "fileName": "s001",
+      "itemName_en": "Dagger",
+      "itemName_de": "Dolch",
+      "atk": 1,
+      "type": "weapon_throwable",
+      "price": "25"
+    },
+    {
+      "fileName": "s002",
+      "itemName_en": "Poison Dagger",
+      "itemName_de": "Giftdolch",
+      "atk": 1,
+      "type": "weapon_throwable",
+      "price": "175"
+    },
+    {
+      "fileName": "s003",
+      "itemName_en": "Short Sword",
+      "itemName_de": "Kurzschwert",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "200"
+    },
+    {
+      "fileName": "s004",
+      "itemName_en": "Gladius",
+      "itemName_de": "Gladius",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "200"
+    },
+    {
+      "fileName": "s005",
+      "itemName_en": "Scimitar",
+      "itemName_de": "Krummsäbel",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "200"
+    },
+    {
+      "fileName": "s006",
+      "itemName_en": "Broadsword",
+      "itemName_de": "Breitschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "300"
+    },
+    {
+      "fileName": "s007",
+      "itemName_en": "Xiphos",
+      "itemName_de": "Xiphos",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "300"
+    },
+    {
+      "fileName": "s008",
+      "itemName_en": "Longsword",
+      "itemName_de": "Langschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "350"
+    },
+    {
+      "fileName": "s009",
+      "itemName_en": "Rapier",
+      "itemName_de": "Rapier",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "250"
+    },
+    {
+      "fileName": "s010",
+      "itemName_en": "Falchion",
+      "itemName_de": "Falchion",
+      "atk": 4,
+      "type": "weapon_two_hand",
+      "price": "450"
+    },
+    {
+      "fileName": "s012",
+      "itemName_en": "Cold Iron Dagger",
+      "itemName_de": "Kaltstahldolch",
+      "atk": 1,
+      "type": "weapon_throwable",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "190"
+    },
+    {
+      "fileName": "s013",
+      "itemName_en": "Iron Short Sword",
+      "itemName_de": "Eisernes Kurzschwert",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "400"
+    },
+    {
+      "fileName": "s014",
+      "itemName_en": "Iron Broadsword",
+      "itemName_de": "Eisernes Breitschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "465"
+    },
+    {
+      "fileName": "s015",
+      "itemName_en": "Cold Iron Claymore",
+      "itemName_de": "Kaltstahl-Claymore",
+      "atk": 3,
+      "type": "weapon_two_hand",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "590"
+    },
+    {
+      "fileName": "s016",
+      "itemName_en": "Dwarven Dagger",
+      "itemName_de": "Zwergendolch",
+      "atk": 1,
+      "type": "weapon_throwable",
+      "price": "40"
+    },
+    {
+      "fileName": "s017",
+      "itemName_en": "Dwarven Short Sword",
+      "itemName_de": "Zwergen-Kurzschwert",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "215"
+    },
+    {
+      "fileName": "s018",
+      "itemName_en": "Dwarven Broadsword",
+      "itemName_de": "Zwergen-Breitschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "315"
+    },
+    {
+      "fileName": "s019",
+      "itemName_en": "Dwarven Longsword",
+      "itemName_de": "Zwergen-Langschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "365"
+    },
+    {
+      "fileName": "s020",
+      "itemName_en": "Elven Dagger",
+      "itemName_de": "Elfen-Dolch",
+      "atk": 1,
+      "type": "weapon_throwable",
+      "price": "40"
+    },
+    {
+      "fileName": "s021",
+      "itemName_en": "Elven Short Sword",
+      "itemName_de": "Elfen-Kurzschwert",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "215"
+    },
+    {
+      "fileName": "s022",
+      "itemName_en": "Elven Broadsword",
+      "itemName_de": "Elfen-Breitschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "315"
+    },
+    {
+      "fileName": "s023",
+      "itemName_en": "Elven Longsword",
+      "itemName_de": "Elfen-Langschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "365"
+    },
+    {
+      "fileName": "s024",
+      "itemName_en": "Goblin Shiv",
+      "itemName_de": "Goblin-Dolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "price": "0"
+    },
+    {
+      "fileName": "s025",
+      "itemName_en": "Orc Cleaver",
+      "itemName_de": "Ork-Hackbeil",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "price": "0"
+    },
+    {
+      "fileName": "s026",
+      "itemName_en": "Handaxe",
+      "itemName_de": "Handaxt",
+      "atk": 2,
+      "type": "weapon_throwable",
+      "price": "225"
+    },
+    {
+      "fileName": "s027",
+      "itemName_en": "Battle Axe",
+      "itemName_de": "Streitaxt",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "300"
+    },
+    {
+      "fileName": "s028",
+      "itemName_en": "Double-Axe",
+      "itemName_de": "Doppelaxt",
+      "atk": 4,
+      "type": "weapon_two_hand",
+      "price": "400"
+    },
+    {
+      "fileName": "s029",
+      "itemName_en": "Bronze Double-Axe",
+      "itemName_de": "Bronze-Doppelaxt",
+      "atk": 4,
+      "type": "weapon_two_hand",
+      "price": "400"
+    },
+    {
+      "fileName": "s030",
+      "itemName_en": "Cold Iron Battle Axe",
+      "itemName_de": "Kaltstahl-Streitaxt",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "465"
+    },
+    {
+      "fileName": "s031",
+      "itemName_en": "Cold Iron Double-Axe",
+      "itemName_de": "Kaltstahl-Doppelaxt",
+      "atk": 4,
+      "type": "weapon_two_hand",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "565"
+    },
+    {
+      "fileName": "s032",
+      "itemName_en": "Dwarven Handaxe",
+      "itemName_de": "Zwergen-Handaxt",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "240"
+    },
+    {
+      "fileName": "s033",
+      "itemName_en": "Dwarven Battle Axe",
+      "itemName_de": "Zwergen-Streitaxt",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "315"
+    },
+    {
+      "fileName": "s034",
+      "itemName_en": "Dwarven Double-Axe",
+      "itemName_de": "Zwergen-Doppelaxt",
+      "atk": 4,
+      "type": "weapon_two_hand",
+      "price": "415"
+    },
+    {
+      "fileName": "s035",
+      "itemName_en": "Flail",
+      "itemName_de": "Flegel",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "250"
+    },
+    {
+      "fileName": "s036",
+      "itemName_en": "Mace",
+      "itemName_de": "Streitkolben",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "200"
+    },
+    {
+      "fileName": "s037",
+      "itemName_en": "Hammer",
+      "itemName_de": "Hammer",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "200"
+    },
+    {
+      "fileName": "s038",
+      "itemName_en": "Cold Iron Mace",
+      "itemName_de": "Kaltstahl-Streitkolben",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "365"
+    },
+    {
+      "fileName": "s039",
+      "itemName_en": "Cold Iron Morning Star",
+      "itemName_de": "Kaltstahl-Morgenstern",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "500"
+    },
+    {
+      "fileName": "s040",
+      "itemName_en": "Cold Iron Hammer",
+      "itemName_de": "Kaltstahl-Hammer",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "400"
+    },
+    {
+      "fileName": "s041",
+      "itemName_en": "Dwarven Hammer",
+      "itemName_de": "Zwergen-Hammer",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "215"
+    },
+    {
+      "fileName": "s042",
+      "itemName_en": "Elven Hammer",
+      "itemName_de": "Elfen-Hammer",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "215"
+    },
+    {
+      "fileName": "s043",
+      "itemName_en": "Oak Quarterstaff",
+      "itemName_de": "Eichen-Kampfstab",
+      "atk": 1,
+      "type": "weapon_two_hand",
+      "price": "100"
+    },
+    {
+      "fileName": "s044",
+      "itemName_en": "Short Spear",
+      "itemName_de": "Kurzspeer",
+      "atk": 2,
+      "type": "weapon_throwable",
+      "price": "300"
+    },
+    {
+      "fileName": "s045",
+      "itemName_en": "Spear",
+      "itemName_de": "Speer",
+      "atk": 2,
+      "type": "weapon_throwable",
+      "price": "275"
+    },
+    {
+      "fileName": "s046",
+      "itemName_en": "Cold Iron Spear",
+      "itemName_de": "Kaltstahl-Speer",
+      "atk": 2,
+      "type": "weapon_throwable",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "440"
+    },
+    {
+      "fileName": "s047",
+      "itemName_en": "Dwarven Spear",
+      "itemName_de": "Zwergen-Speer",
+      "atk": 2,
+      "type": "weapon_throwable",
+      "price": "290"
+    },
+    {
+      "fileName": "s048",
+      "itemName_en": "Elven Spear",
+      "itemName_de": "Elfen-Speer",
+      "atk": 2,
+      "type": "weapon_throwable",
+      "price": "290"
+    },
+    {
+      "fileName": "s049",
+      "itemName_en": "Wood Short Bow",
+      "itemName_de": "Holz-Kurzbogen",
+      "atk": 2,
+      "type": "weapon_two_hand",
+      "price": "225"
+    },
+    {
+      "fileName": "s050",
+      "itemName_en": "Crossbow",
+      "itemName_de": "Armbrust",
+      "atk": 3,
+      "type": "weapon_two_hand",
+      "price": "400"
+    },
+    {
+      "fileName": "s051",
+      "itemName_en": "Dwarven Crossbow",
+      "itemName_de": "Zwergen-Armbrust",
+      "atk": 3,
+      "type": "weapon_two_hand",
+      "price": "415"
+    },
+    {
+      "fileName": "s052",
+      "itemName_en": "Elven Short Bow",
+      "itemName_de": "Elfen-Kurzbogen",
+      "atk": 2,
+      "type": "weapon_two_hand",
+      "price": "240"
+    },
+    {
+      "fileName": "s053",
+      "itemName_en": "Wood Buckler",
+      "itemName_de": "Holz-Rundschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "125"
+    },
+    {
+      "fileName": "s054",
+      "itemName_en": "Wood Kite Shield",
+      "itemName_de": "Holz-Kiteschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "150"
+    },
+    {
+      "fileName": "s055",
+      "itemName_en": "Bronze Round Shielc",
+      "itemName_de": "Bronze-Rundschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "125"
+    },
+    {
+      "fileName": "s056",
+      "itemName_en": "Plague Mask",
+      "itemName_de": "Pestmaske",
+      "def": 1,
+      "type": "armor_helmet",
+      "effects": [
+        {
+          "key": "resist_poison",
+          "value": 5
+        }
+      ],
+      "price": "325"
+    },
+    {
+      "fileName": "s057",
+      "itemName_en": "Leather Helmet",
+      "itemName_de": "Lederhelm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "150"
+    },
+    {
+      "fileName": "s058",
+      "itemName_en": "Leather Armor",
+      "itemName_de": "Lederrüstung",
+      "def": 1,
+      "type": "armor_armor",
+      "price": "500"
+    },
+    {
+      "fileName": "s059",
+      "itemName_en": "Helmet",
+      "itemName_de": "Helm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "150"
+    },
+    {
+      "fileName": "s060",
+      "itemName_en": "Chain Shirt",
+      "itemName_de": "Kettenhemd",
+      "def": 1,
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "resist_trap",
+          "value": 5
+        }
+      ],
+      "price": "750"
+    },
+    {
+      "fileName": "s061",
+      "itemName_en": "Half-Plate",
+      "itemName_de": "Halbrüstung",
+      "def": 2,
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -3
+        }
+      ],
+      "price": "850"
+    },
+    {
+      "fileName": "s062",
+      "itemName_en": "Spiked Wankle",
+      "itemName_de": "Stachelschild",
+      "def": 1,
+      "type": "armor_shield",
+      "effects": [
+        {
+          "key": "immune_grapple"
+        }
+      ],
+      "price": "275"
+    },
+    {
+      "fileName": "s063",
+      "itemName_en": "Cold Iron Helmet",
+      "itemName_de": "Kaltstahlhelm",
+      "def": 1,
+      "type": "armor_helmet",
+      "effects": [
+        {
+          "key": "cold_iron"
+        }
+      ],
+      "price": "315"
+    },
+    {
+      "fileName": "s064",
+      "itemName_en": "Cold Iron Half-Plate",
+      "itemName_de": "Kaltstahl-Halbrüstung",
+      "def": 2,
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "cold_iron"
+        },
+        {
+          "key": "movement",
+          "value": -3
+        }
+      ],
+      "price": "1165"
+    },
+    {
+      "fileName": "s065",
+      "itemName_en": "Dwarven Kite Shield",
+      "itemName_de": "Zwergen-Kiteschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "165"
+    },
+    {
+      "fileName": "s066",
+      "itemName_en": "Dwarven Helmet",
+      "itemName_de": "Zwergenhelm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "165"
+    },
+    {
+      "fileName": "s067",
+      "itemName_en": "Dwarven Half-Plate",
+      "itemName_de": "Zwergen-Halbrüstung",
+      "def": 2,
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -3
+        }
+      ],
+      "price": "865"
+    },
+    {
+      "fileName": "s068",
+      "itemName_en": "Elven Kite Shield",
+      "itemName_de": "Elfen-Kiteschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "165"
+    },
+    {
+      "fileName": "s069",
+      "itemName_en": "Elven Helmet",
+      "itemName_de": "Elfenhelm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "165"
+    },
+    {
+      "fileName": "s070",
+      "itemName_en": "Elven Half-Plate",
+      "itemName_de": "Elfen-Halbrüstung",
+      "def": 2,
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -2
+        }
+      ],
+      "price": "865"
+    },
+    {
+      "fileName": "s071",
+      "itemName_en": "Wool Hood",
+      "itemName_de": "Wollkapuze",
+      "type": "armor_helmet",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 1
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s072",
+      "itemName_en": "Silk Hood",
+      "itemName_de": "Seidenkapuze",
+      "type": "armor_helmet",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 2
+        }
+      ],
+      "price": "100"
+    },
+    {
+      "fileName": "s073",
+      "itemName_en": "Linen Mask",
+      "itemName_de": "Leinenmaske",
+      "type": "armor_helmet",
+      "effects": [
+        {
+          "key": "resist_poison",
+          "value": 5
+        }
+      ],
+      "price": "150"
+    },
+    {
+      "fileName": "s074",
+      "itemName_en": "Wool Cloak",
+      "itemName_de": "Wollumhang",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 1
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s075",
+      "itemName_en": "Hide Cloak",
+      "itemName_de": "Fellumhang",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 1
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s076",
+      "itemName_en": "Leather Cloak",
+      "itemName_de": "Lederumhang",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 2
+        }
+      ],
+      "price": "100"
+    },
+    {
+      "fileName": "s077",
+      "itemName_en": "Sendal Cloak",
+      "itemName_de": "Sendalumhang",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 2
+        }
+      ],
+      "price": "100"
+    },
+    {
+      "fileName": "s078",
+      "itemName_en": "Brocade Cloak",
+      "itemName_de": "Brokatumhang",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 2
+        }
+      ],
+      "price": "100"
+    },
+    {
+      "fileName": "s079",
+      "itemName_en": "Linen Tunic",
+      "itemName_de": "Leinentunika",
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "resist_trap",
+          "value": 6
+        }
+      ],
+      "price": "75"
+    },
+    {
+      "fileName": "s080",
+      "itemName_en": "Stote Tunic",
+      "itemName_de": "Stofftunika",
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "resist_trap",
+          "value": 6
+        }
+      ],
+      "price": "75"
+    },
+    {
+      "fileName": "s081",
+      "itemName_en": "Wool Tabard",
+      "itemName_de": "Wollwappenrock",
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "resist_trap",
+          "value": 5
+        }
+      ],
+      "price": "250"
+    },
+    {
+      "fileName": "s082",
+      "itemName_en": "Brocade Tabard",
+      "itemName_de": "Brokatwappenrock",
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "resist_trap",
+          "value": 4
+        }
+      ],
+      "price": "400"
+    },
+    {
+      "fileName": "s083",
+      "itemName_en": "Damask Tabard",
+      "itemName_de": "Damastwappenrock",
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "resist_trap",
+          "value": 3
+        }
+      ],
+      "price": "550"
+    },
+    {
+      "fileName": "s084",
+      "itemName_en": "Wool Gloves",
+      "itemName_de": "Wollhandschuhe",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_attack",
+          "value": 1
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s085",
+      "itemName_en": "Satin Gloves",
+      "itemName_de": "Satinhandschuhe",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_attack",
+          "value": 1
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s086",
+      "itemName_en": "Leather Gloves",
+      "itemName_de": "Lederhandschuhe",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_attack",
+          "value": 1
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s087",
+      "itemName_en": "Leather Bracers",
+      "itemName_de": "Lederarmschienen",
+      "def": 1,
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "not_equip",
+          "value": "shield"
+        }
+      ],
+      "price": "100"
+    },
+    {
+      "fileName": "s088",
+      "itemName_en": "Leather Pauldrons",
+      "itemName_de": "Leder-Schulterplatten",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_any",
+          "value": 1
+        }
+      ],
+      "price": "150"
+    },
+    {
+      "fileName": "s089",
+      "itemName_en": "Pauldrons",
+      "itemName_de": "Schulterplatten",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_any",
+          "value": 1
+        }
+      ],
+      "price": "150"
+    },
+    {
+      "fileName": "s090",
+      "itemName_en": "Leather Boots",
+      "itemName_de": "Lederstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 1
+        }
+      ],
+      "price": "25"
+    },
+    {
+      "fileName": "s091",
+      "itemName_en": "Suede Boots",
+      "itemName_de": "Wildlederstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 1
+        }
+      ],
+      "price": "25"
+    },
+    {
+      "fileName": "s092",
+      "itemName_en": "Fine Leather Boots",
+      "itemName_de": "Feinlederstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 2
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s093",
+      "itemName_en": "inforced Suede Boot",
+      "itemName_de": "Verstärkte Wildlederstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 2
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s094",
+      "itemName_en": "Plate Boots",
+      "itemName_de": "Plattenstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 1
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s095",
+      "itemName_en": "Fur Cloak",
+      "itemName_de": "Fellumhang",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "resist_ice",
+          "value": 5
+        }
+      ],
+      "price": "150"
+    },
+    {
+      "fileName": "s096",
+      "itemName_en": "Fur Boots",
+      "itemName_de": "Fellstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 1
+        },
+        {
+          "key": "movement_cold",
+          "value": 2
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s097",
+      "itemName_en": "Cold Iron Pauldrons",
+      "itemName_de": "Kaltstahleisenschulterplatten",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "cold_iron"
+        },
+        {
+          "key": "reroll_any",
+          "value": 1
+        }
+      ],
+      "price": "115"
+    },
+    {
+      "fileName": "s098",
+      "itemName_en": "Cold Iron Plate Boots",
+      "itemName_de": "Kaltstahlplattenstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "cold_iron"
+        },
+        {
+          "key": "reroll_defence",
+          "value": 2
+        }
+      ],
+      "price": "115"
+    },
+    {
+      "fileName": "s099",
+      "itemName_en": "Dwarven Cloak",
+      "itemName_de": "Zwergenumhang",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 3
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "fileName": "s100",
+      "itemName_en": "Dwarven Gloves",
+      "itemName_de": "Zwergenhandschuhe",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_attack",
+          "value": 1
+        }
+      ],
+      "price": "75"
+    },
+    {
+      "fileName": "s101",
+      "itemName_en": "Dwarven Bracers",
+      "itemName_de": "Zwergenarmschienen",
+      "def": 1,
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 1
+        },
+        {
+          "key": "not_equip",
+          "value": "shield"
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "fileName": "s102",
+      "itemName_en": "Dwarven Pauldrons",
+      "itemName_de": "Zwergen-Schulterplatten",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_any",
+          "value": 1
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "fileName": "s103",
+      "itemName_en": "Dwarven Boots",
+      "itemName_de": "Zwergenstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 2
+        }
+      ],
+      "price": "75"
+    },
+    {
+      "fileName": "s104",
+      "itemName_en": "Elven Cloak",
+      "itemName_de": "Elfenumhang",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 2
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "fileName": "s105",
+      "itemName_en": "Elven Gauntlets",
+      "itemName_de": "Elfen-Panzerhandschuhe",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_attack",
+          "value": 2
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "fileName": "s106",
+      "itemName_en": "Elven Bracers",
+      "itemName_de": "Elfenarmschienen",
+      "def": 1,
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 1
+        },
+        {
+          "key": "not_equip",
+          "value": "shield"
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "fileName": "s107",
+      "itemName_en": "Elven Pauldrons",
+      "itemName_de": "Elfen-Schulterplatten",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_any",
+          "value": 1
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "fileName": "s108",
+      "itemName_en": "Elven Boots",
+      "itemName_de": "Elfenstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 2
+        }
+      ],
+      "price": "75"
+    },
+    {
+      "fileName": "s109",
+      "itemName_en": "Tool Belt",
+      "itemName_de": "Werkzeuggürtel",
+      "type": "miscellaneous_belt",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 4
+        },
+        {
+          "key": "disarm_trap",
+          "value": 4
+        }
+      ],
+      "price": "250"
+    },
+    {
+      "fileName": "s110",
+      "itemName_en": "Lantern",
+      "itemName_de": "Laterne",
+      "type": "weapon_one_hand",
+      "price": "20"
+    },
+    {
+      "fileName": "s111",
+      "itemName_en": "Dagger",
+      "itemName_de": "Dolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "price": "25"
+    },
+    {
+      "fileName": "s112",
+      "itemName_en": "Double-Dagger",
+      "itemName_de": "Doppeldolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "reroll_attack",
+          "value": 1
+        }
+      ],
+      "price": "125"
+    },
+    {
+      "fileName": "s113",
+      "itemName_en": "Golden Kris Knife",
+      "itemName_de": "Goldenes Kris-Messer",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "price": "75"
+    },
+    {
+      "fileName": "s114",
+      "itemName_en": "Short Sword",
+      "itemName_de": "Kurzschwert",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "200"
+    },
+    {
+      "fileName": "s115",
+      "itemName_en": "Broadsword",
+      "itemName_de": "Breitschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "300"
+    },
+    {
+      "fileName": "s116",
+      "itemName_en": "Golden Broadsword",
+      "itemName_de": "Goldenes Breitschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "350"
+    },
+    {
+      "fileName": "s117",
+      "itemName_en": "Longsword",
+      "itemName_de": "Langschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "350"
+    },
+    {
+      "fileName": "s118",
+      "itemName_en": "Rapier",
+      "itemName_de": "Rapier",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "250"
+    },
+    {
+      "fileName": "s121",
+      "itemName_en": "Noble Longsword",
+      "itemName_de": "Edles Langschwert",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "500"
+    },
+    {
+      "fileName": "s122",
+      "itemName_en": "Dwarven Dagger",
+      "itemName_de": "Zwergen-Dolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "price": "40"
+    },
+    {
+      "fileName": "s123",
+      "itemName_en": "Elven Dagger",
+      "itemName_de": "Elfen-Dolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "price": "40"
+    },
+    {
+      "fileName": "s124",
+      "itemName_en": "Goblin Shiv",
+      "itemName_de": "Goblin Shiv",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "price": "0"
+    },
+    {
+      "fileName": "s125",
+      "itemName_en": "Greataxe",
+      "itemName_de": "Große Axt",
+      "atk": 4,
+      "type": "weapon_two_hand",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -1
+        }
+      ],
+      "price": "450"
+    },
+    {
+      "fileName": "s126",
+      "itemName_en": "Scorpion Axe",
+      "itemName_de": "Skorpion Axt",
+      "atk": 4,
+      "type": "weapon_two_hand",
+      "effects": [
+        {
+          "key": "against_dwarfs",
+          "value": 1
+        }
+      ],
+      "price": "550"
+    },
+    {
+      "fileName": "s127",
+      "itemName_en": "Morning Star",
+      "itemName_de": "Morgenstern",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "price": "300"
+    },
+    {
+      "fileName": "s128",
+      "itemName_en": "Golden Hammer",
+      "itemName_de": "Goldener Hammer",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "250"
+    },
+    {
+      "fileName": "s129",
+      "itemName_en": "War Hammer",
+      "itemName_de": "Kriegshammer",
+      "atk": 5,
+      "type": "weapon_two_hand",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -2
+        }
+      ],
+      "price": "525"
+    },
+    {
+      "fileName": "s130",
+      "itemName_en": "Walnut Quarterstaff",
+      "itemName_de": "Walnuss-Langstock",
+      "atk": 1,
+      "type": "weapon_two_hand",
+      "price": "100"
+    },
+    {
+      "fileName": "s131",
+      "itemName_en": "Spear",
+      "itemName_de": "Speer",
+      "atk": 2,
+      "type": "weapon_two_hand",
+      "price": "275"
+    },
+    {
+      "fileName": "s132",
+      "itemName_en": "Trident",
+      "itemName_de": "Dreizack",
+      "atk": 2,
+      "type": "weapon_two_hand",
+      "price": "275"
+    },
+    {
+      "fileName": "s133",
+      "itemName_en": "Scythe",
+      "itemName_de": "Sense",
+      "atk": 3,
+      "type": "weapon_two_hand",
+      "price": "375"
+    },
+    {
+      "fileName": "s134",
+      "itemName_en": "Light Crossbow",
+      "itemName_de": "Leichte Armbrust",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "300"
+    },
+    {
+      "fileName": "s135",
+      "itemName_en": "Wood Longbow",
+      "itemName_de": "Holz-Langbogen",
+      "atk": 3,
+      "type": "weapon_two_hand",
+      "price": "325"
+    },
+    {
+      "fileName": "s136",
+      "itemName_en": "Elven Longbow",
+      "itemName_de": "Elfen-Langbogen",
+      "atk": 3,
+      "type": "weapon_two_hand",
+      "price": "340"
+    },
+    {
+      "fileName": "s137",
+      "itemName_en": "Wood Tower Shield",
+      "itemName_de": "Holz-Turmschild",
+      "def": 2,
+      "type": "armor_shield",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -3
+        }
+      ],
+      "price": "200"
+    },
+    {
+      "fileName": "s138",
+      "itemName_en": "Buckler",
+      "itemName_de": "Rundschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "125"
+    },
+    {
+      "fileName": "s139",
+      "itemName_en": "Golden Buckler",
+      "itemName_de": "Goldener Rundschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "175"
+    },
+    {
+      "fileName": "s140",
+      "itemName_en": "Tower Shield",
+      "itemName_de": "Turmschild",
+      "def": 2,
+      "type": "armor_shield",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -3
+        }
+      ],
+      "price": "200"
+    },
+    {
+      "fileName": "s141",
+      "itemName_en": "Leather Hat",
+      "itemName_de": "Lederhut",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "150"
+    },
+    {
+      "fileName": "s142",
+      "itemName_en": "Leather Hat",
+      "itemName_de": "Lederhut",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "150"
+    },
+    {
+      "fileName": "s143",
+      "itemName_en": "Bronze Helmet",
+      "itemName_de": "Bronzehelm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "150"
+    },
+    {
+      "fileName": "s144",
+      "itemName_en": "Scale Helmet",
+      "itemName_de": "Skala-Helm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "150"
+    },
+    {
+      "fileName": "s145",
+      "itemName_en": "Golden Scale Helmet",
+      "itemName_de": "Goldener Skala-Helm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "200"
+    },
+    {
+      "fileName": "s146",
+      "itemName_en": "Golden Chain Cowl",
+      "itemName_de": "Goldene Kettenhaube",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "200"
+    },
+    {
+      "fileName": "s147",
+      "itemName_en": "Golden Half-Plate",
+      "itemName_de": "Goldene Halbplatte",
+      "def": 2,
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -3
+        }
+      ],
+      "price": "900"
+    },
+    {
+      "fileName": "s148",
+      "itemName_en": "Noble Helm",
+      "itemName_de": "Edler Helm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "300"
+    },
+    {
+      "fileName": "s149",
+      "itemName_en": "Noble Half-Plate",
+      "itemName_de": "Edle Halbplatten",
+      "def": 2,
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -3
+        }
+      ],
+      "price": "1000"
+    },
+    {
+      "fileName": "s150",
+      "itemName_en": "Wood Round Shield",
+      "itemName_de": "Holz-Rundschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "125"
+    },
+    {
+      "fileName": "s151",
+      "itemName_en": "Wood Kite Shield",
+      "itemName_de": "Holz-Kiteschild",
+      "def": 1,
+      "type": "armor_shield",
+      "price": "125"
+    },
+    {
+      "fileName": "s152",
+      "itemName_en": "Dwarven Tower Shield",
+      "itemName_de": "Zwergen-Turmschild",
+      "def": 2,
+      "type": "armor_shield",
+      "effects": [
+        {
+          "key": "movement",
+          "value": -3
+        }
+      ],
+      "price": "215"
+    },
+    {
+      "fileName": "s153",
+      "itemName_en": "Elven Helmet",
+      "itemName_de": "Elfenhelm",
+      "def": 1,
+      "type": "armor_helmet",
+      "price": "165"
+    },
+    {
+      "fileName": "s154",
+      "itemName_en": "Glade Knight Armor",
+      "itemName_de": "Wiesenkrieger-Rüstung",
+      "def": 1,
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 1
+        },
+        {
+          "key": "class_elf"
+        }
+      ],
+      "price": "665"
+    },
+    {
+      "fileName": "s155",
+      "itemName_en": "Linen Cloak",
+      "itemName_de": "Leinenmantel",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 1
+        }
+      ],
+      "price": "50"
+    },
+    {
+      "fileName": "s156",
+      "itemName_en": "Golden Pauldrons",
+      "itemName_de": "Goldene Schulterpanzer",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_any",
+          "value": 1
+        }
+      ],
+      "price": "150"
+    },
+    {
+      "fileName": "s157",
+      "itemName_en": "Noble Tunic",
+      "itemName_de": "Edle Tunika",
+      "type": "armor_armor",
+      "effects": [
+        {
+          "key": "resist_trap",
+          "value": 6
+        }
+      ],
+      "price": "450"
+    },
+    {
+      "fileName": "s158",
+      "itemName_en": "Noble Pauldrons",
+      "itemName_de": "Edler Schulterpanzer",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_any",
+          "value": 1
+        }
+      ],
+      "price": "250"
+    },
+    {
+      "fileName": "s159",
+      "itemName_en": "Noble Plate Boots",
+      "itemName_de": "Edle Plattenstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 1
+        }
+      ],
+      "price": "200"
+    },
+    {
+      "fileName": "s160",
+      "itemName_en": "Dungeoneering Pack",
+      "itemName_de": "Dungeon-Erkundungspaket",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 3
+        },
+        {
+          "key": "disarm_trap"
+        }
+      ],
+      "price": "200"
+    },
+    {
+      "fileName": "s161",
+      "itemName_en": "Alchemy Belt",
+      "itemName_de": "Alchemie-Gürtel",
+      "type": "miscellaneous_belt",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 5
+        },
+        {
+          "key": "craft_potion"
+        }
+      ],
+      "price": "400"
+    },
+    {
+      "fileName": "s162",
+      "itemName_en": "Mithril Dagger",
+      "itemName_de": "Mithril-Dolch",
+      "atk": 1,
+      "type": "weapon_throwable",
+      "price": "75"
+    },
+    {
+      "fileName": "s163",
+      "itemName_en": "Mithril Longsword",
+      "itemName_de": "Mithril-Langschwert",
+      "atk": 3,
+      "type": "weapon_throwable",
+      "price": "400"
+    },
+    {
+      "fileName": "s164",
+      "itemName_en": "Mithril Handaxe",
+      "itemName_de": "Mithril-Handbeil",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "300"
+    },
+    {
+      "fileName": "s165",
+      "itemName_en": "Mithril Greataxe",
+      "itemName_de": "Mithril-Großaxt",
+      "atk": 4,
+      "type": "weapon_two_hand",
+      "price": "550"
+    },
+    {
+      "fileName": "s166",
+      "itemName_en": "Mithril Hammer",
+      "itemName_de": "Mithrilhammer",
+      "atk": 2,
+      "type": "weapon_one_hand",
+      "price": "250"
+    },
+    {
+      "fileName": "s167",
+      "itemName_en": "Mithril War Hammer",
+      "itemName_de": "Mithril-Kriegshammer",
+      "atk": 5,
+      "type": "weapon_two_hand",
+      "price": "600"
+    },
+    {
+      "fileName": "s168",
+      "itemName_en": "Mithril Quarterstaff",
+      "itemName_de": "Mithril-Stab",
+      "atk": 2,
+      "type": "weapon_two_hand",
+      "price": "275"
+    },
+    {
+      "fileName": "s169",
+      "itemName_en": "Mithril Half-Plate",
+      "itemName_de": "Mithril-Halbplatte",
+      "def": 2,
+      "type": "armor_armor",
+      "price": "1150"
+    },
+    {
+      "fileName": "s170",
+      "itemName_en": "Mithril Pauldrons",
+      "itemName_de": "Mithril-Schulterpanzer",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_any",
+          "value": 2
+        }
+      ],
+      "price": "275"
+    },
+    {
+      "fileName": "s171",
+      "itemName_en": "Mithril Plate Boots",
+      "itemName_de": "Mithril-Plattenstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 3
+        }
+      ],
+      "price": "225"
+    },
+    {
+      "fileName": "s172",
+      "itemName_en": "Shadowsteel Dagger",
+      "itemName_de": "Schattenstahl-Dolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "shadow_steel"
+        }
+      ],
+      "price": "225"
+    },
+    {
+      "fileName": "s173",
+      "itemName_en": "Shadowsteel Crown",
+      "itemName_de": "Schattenstahlkrone",
+      "def": 1,
+      "type": "armor_helmet",
+      "effects": [
+        {
+          "key": "shadow_steel"
+        },
+        {
+          "key": "night_vision"
+        }
+      ],
+      "price": "600"
+    },
+    {
+      "fileName": "s174",
+      "itemName_en": "Shadowsteel Pauldrons",
+      "itemName_de": "Schattenstahl-Schulterpanzer",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "shadow_steel"
+        },
+        {
+          "key": "reroll_any",
+          "value": 3
+        }
+      ],
+      "price": "500"
+    },
+    {
+      "fileName": "s175",
+      "itemName_en": "Bloodsteel Dagger",
+      "itemName_de": "Blutstahl-Dolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "blood_steel"
+        }
+      ],
+      "price": "225"
+    },
+    {
+      "fileName": "s176",
+      "itemName_en": "Bloodsteel Pauldrons",
+      "itemName_de": "Blutstahl-Schulterpanzer",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "blood_steel"
+        },
+        {
+          "key": "reroll_any",
+          "value": 3
+        }
+      ],
+      "price": "500"
+    },
+    {
+      "fileName": "s177",
+      "itemName_en": "Lavasteel Dagger",
+      "itemName_de": "Lavastahl-Dolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "lava_steel"
+        }
+      ],
+      "price": "225"
+    },
+    {
+      "fileName": "s178",
+      "itemName_en": "Lavasteel Pauldrons",
+      "itemName_de": "Lavastahl-Schulterpanzer",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "lava_steel"
+        },
+        {
+          "key": "reroll_any",
+          "value": 3
+        }
+      ],
+      "price": "500"
+    },
+    {
+      "fileName": "s179",
+      "itemName_en": "Phase Dagger",
+      "itemName_de": "Phasen-Dolch",
+      "atk": 1,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 1
+        },
+        {
+          "key": "ignore_defense"
+        }
+      ],
+      "price": "400"
+    },
+    {
+      "fileName": "s180",
+      "itemName_en": "Blade of Battlemind",
+      "itemName_de": "Klinge des Kampfgeistes",
+      "atk": 3,
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 1
+        },
+        {
+          "key": "reroll_attack",
+          "value": 1
+        }
+      ],
+      "price": "775"
+    },
+    {
+      "fileName": "s184",
+      "itemName_en": "Mage Blade",
+      "itemName_de": "Magierklinge",
+      "type": "magic_hat",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 1
+        },
+        {
+          "key": "ignore_defense"
+        }
+      ],
+      "price": "525"
+    },
+    {
+      "fileName": "s185",
+      "itemName_en": "Mage Blade",
+      "itemName_de": "Magierklinge",
+      "type": "magic_hat",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 1
+        },
+        {
+          "key": "ignore_defense"
+        }
+      ],
+      "price": "525"
+    },
+    {
+      "fileName": "s186",
+      "itemName_en": "Arcane Wand",
+      "itemName_de": "Arkaner Zauberstab",
+      "type": "magic_hat_2",
+      "requirements": {
+        "classRestriction": "SPELLCASTERS"
+      },
+      "price": "425",
+      "effects": [
+        {
+          "key": "wand_mind_charges"
+        },
+        {
+          "key": "charge",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "fileName": "s187",
+      "itemName_en": "Arcane Fork",
+      "itemName_de": "Arkane Gabel",
+      "type": "magic_hat_2",
+      "requirements": {
+        "classRestriction": "SPELLCASTERS"
+      },
+      "price": "575",
+      "effects": [
+        {
+          "key": "dual_cast"
+        }
+      ]
+    },
+    {
+      "fileName": "s188",
+      "itemName_en": "Rod of Quicksand",
+      "itemName_de": "Stab des Treibsands",
+      "type": "magic_hat_2",
+      "requirements": {
+        "classRestriction": "SPELLCASTERS"
+      },
+      "price": "425",
+      "effects": [
+        {
+          "key": "quicksand"
+        },
+        {
+          "key": "charge",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "fileName": "s189",
+      "itemName_en": "Arcane Mantle",
+      "itemName_de": "Arkaner Mantel",
+      "type": "magic_hat_2",
+      "requirements": {
+        "classRestriction": "SPELLCASTERS"
+      },
+      "price": "375",
+      "def": 1
+    },
+    {
+      "fileName": "s190",
+      "itemName_en": "Ring of Muscularity",
+      "itemName_de": "Ring der Muskulatur",
+      "type": "miscellaneous_ring",
+      "effects": [
+        {
+          "key": "body",
+          "value": 1
+        }
+      ],
+      "price": "525"
+    },
+    {
+      "fileName": "s191",
+      "itemName_en": "Ring of Arcana",
+      "itemName_de": "Ring der Arkana",
+      "type": "miscellaneous_ring",
+      "effects": [
+        {
+          "key": "cast_spell"
+        }
+      ],
+      "price": "425"
+    },
+    {
+      "fileName": "s192",
+      "itemName_en": "Ring of Escape",
+      "itemName_de": "Ring der Flucht",
+      "type": "miscellaneous_ring",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 1
+        },
+        {
+          "key": "dungeon_escape"
+        }
+      ],
+      "price": "575"
+    },
+    {
+      "fileName": "s193",
+      "itemName_en": "Ring of Fire",
+      "itemName_de": "Ring des Feuers",
+      "type": "miscellaneous_ring",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 2
+        },
+        {
+          "key": "ignore_fire"
+        }
+      ],
+      "price": "450"
+    },
+    {
+      "fileName": "s194",
+      "itemName_en": "Amulet of Wisdom",
+      "itemName_de": "Amulett der Weisheit",
+      "type": "miscellaneous_amulet",
+      "effects": [
+        {
+          "key": "mind",
+          "value": 1
+        }
+      ],
+      "price": "525"
+    },
+    {
+      "fileName": "s195",
+      "itemName_en": "Boots of Jumping",
+      "itemName_de": "Sprungstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 5
+        },
+        {
+          "key": "auto_jump_tramp"
+        }
+      ],
+      "price": "675"
+    },
+    {
+      "fileName": "s196",
+      "itemName_en": "Bangles of Healing",
+      "itemName_de": "Armreife der Heilung",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 1
+        },
+        {
+          "key": "heal",
+          "value": 2
+        }
+      ],
+      "price": "700"
+    },
+    {
+      "fileName": "s197",
+      "itemName_en": "Dualing Scarf",
+      "itemName_de": "Doppelschal",
+      "type": "magic_hat_2",
+      "effects": [
+        {
+          "key": "reroll_defence",
+          "value": 2
+        },
+        {
+          "key": "two_times"
+        }
+      ],
+      "requirements": {
+        "classRestriction": "SPELLCASTERS"
+      },
+      "price": "700"
+    },
+    {
+      "fileName": "s198",
+      "itemName_en": "Shadow Dust",
+      "itemName_de": "Schattenstaub",
+      "type": "miscellaneous",
+      "price": "500"
+    },
+    {
+      "fileName": "s204",
+      "itemName_en": "Gladiator Gauntlets",
+      "itemName_de": "Gladiatorenhandschuhe",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "reroll_attack",
+          "value": 4
+        }
+      ],
+      "price": "800"
+    },
+    {
+      "fileName": "s205",
+      "itemName_en": "Gladiator Helm",
+      "itemName_de": "Gladiatorenhelm",
+      "def": 1,
+      "type": "armor_helmet",
+      "effects": [
+        {
+          "key": "reroll_black"
+        }
+      ],
+      "price": "475"
+    },
+    {
+      "fileName": "s208",
+      "itemName_en": "Frost Bracelet",
+      "itemName_de": "Frost-Armband",
+      "type": "armor_gloves",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 3
+        },
+        {
+          "key": "cancel_ice_spell"
+        }
+      ],
+      "price": "675"
+    },
+    {
+      "fileName": "s209",
+      "itemName_en": "Frost Ring",
+      "itemName_de": "Frostring",
+      "type": "miscellaneous_ring",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 5
+        },
+        {
+          "key": "ignore_ice_damage"
+        }
+      ],
+      "price": "825"
+    },
+    {
+      "fileName": "s212",
+      "itemName_en": "Rod of Bone",
+      "itemName_de": "Knochenstab",
+      "type": "weapon_one_hand",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 1
+        },
+        {
+          "key": "control_skelet"
+        }
+      ],
+      "requirements": {
+        "classRestriction": "WIZARD"
+      },
+      "price": "575"
+    },
+    {
+      "fileName": "s214",
+      "itemName_en": "Stave of Mirrors",
+      "itemName_de": "Spiegelstab",
+      "type": "weapon_two_hand",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 5
+        },
+        {
+          "key": "reflect_spells"
+        }
+      ],
+      "requirements": {
+        "classRestriction": "SPELLCASTERS"
+      },
+      "price": "850"
+    },
+    {
+      "fileName": "s216",
+      "itemName_en": "Glade Knight Boots",
+      "itemName_de": "Wiesenritterstiefel",
+      "type": "armor_boots",
+      "effects": [
+        {
+          "key": "movement",
+          "value": 4
+        }
+      ],
+      "requirements": {
+        "classRestriction": "ELF"
+      },
+      "price": "625"
+    },
+    {
+      "fileName": "s217",
+      "itemName_en": "Light of Shatumal",
+      "itemName_de": "Licht von Shatumal",
+      "type": "miscellaneous",
+      "price": "775",
+      "effects": [
+        {
+          "key": "absorb_mind"
+        },
+        {
+          "key": "charge",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "fileName": "s218",
+      "itemName_en": "Cloak of Phasing",
+      "itemName_de": "Phasenmantel",
+      "type": "armor_cloak",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 3
+        },
+        {
+          "key": "ethereal"
+        }
+      ],
+      "requirements": {
+        "classRestriction": "ELF"
+      },
+      "price": "650"
+    },
+    {
+      "fileName": "as001",
+      "itemName_en": "Potion of Healing",
+      "itemName_de": "Heiltrank",
+      "type": "potion_heal",
+      "price": "500"
+    },
+    {
+      "fileName": "as002",
+      "itemName_en": "Potion of Defence",
+      "itemName_de": "Verteidigungstrank",
+      "type": "potion_buff",
+      "price": "400"
+    },
+    {
+      "fileName": "as003",
+      "itemName_en": "Potion of Strength",
+      "itemName_de": "Stärketrank",
+      "type": "potion_buff",
+      "price": "400"
+    },
+    {
+      "fileName": "as004",
+      "itemName_en": "Minor Potion of Healing",
+      "itemName_de": "Kleiner Heiltrank",
+      "type": "potion_heal",
+      "price": "200"
+    },
+    {
+      "fileName": "as005",
+      "itemName_en": "'Last Chance' Potion",
+      "itemName_de": "„Letzte Chance“-Trank",
+      "type": "potion_heal",
+      "price": "100"
+    },
+    {
+      "fileName": "as006",
+      "itemName_en": "Potion of Battle",
+      "itemName_de": "Kampfelixier",
+      "type": "potion_buff",
+      "price": "200"
+    },
+    {
+      "fileName": "as007",
+      "itemName_en": "Potion of Magic",
+      "itemName_de": "Magietrank",
+      "type": "potion_buff",
+      "price": "400"
+    },
+    {
+      "fileName": "as008",
+      "itemName_en": "Potion of Restoration",
+      "itemName_de": "Wiederherstellungstrank",
+      "type": "potion_heal",
+      "price": "500"
+    },
+    {
+      "fileName": "as009",
+      "itemName_en": "Potion of Speed",
+      "itemName_de": "Geschwindigkeitstrank",
+      "type": "potion_buff",
+      "price": "200"
+    },
+    {
+      "fileName": "as010",
+      "itemName_en": "Holy Water",
+      "itemName_de": "Geweihtes Wasser",
+      "type": "potion_dmg",
+      "price": "400"
+    },
+    {
+      "fileName": "as011",
+      "itemName_en": "Potion of Dexterity",
+      "itemName_de": "Geschicklichkeitstrank",
+      "type": "potion_buff",
+      "price": "100"
+    },
+    {
+      "fileName": "as012",
+      "itemName_en": "Simple Antidote",
+      "itemName_de": "Einfaches Gegengift",
+      "type": "potion_heal",
+      "price": "200"
+    },
+    {
+      "fileName": "as013",
+      "itemName_en": "Potion of the North Wind",
+      "itemName_de": "Trank des Nordwinds",
+      "type": "potion_buff",
+      "price": "200"
+    },
+    {
+      "fileName": "as014",
+      "itemName_en": "Potion of Frost Hide",
+      "itemName_de": "Frosthaut-Trank",
+      "type": "potion_buff",
+      "price": "300"
+    },
+    {
+      "fileName": "as015",
+      "itemName_en": "Essence of Battle Rage",
+      "itemName_de": "Essenz der Kampfwut",
+      "type": "potion_buff",
+      "price": "400"
+    },
+    {
+      "fileName": "as016",
+      "itemName_en": "Potion of Icy Resolve",
+      "itemName_de": "Trank des eisigen Entschlusses",
+      "type": "potion_heal",
+      "price": "500"
+    },
+    {
+      "fileName": "as017",
+      "itemName_en": "Potion of Grounding",
+      "itemName_de": "Erdungstrank",
+      "type": "potion_buff",
+      "price": "200"
+    },
+    {
+      "fileName": "as018",
+      "itemName_en": "Hearthwine",
+      "itemName_de": "Herdwein",
+      "type": "potion_heal",
+      "price": "100"
+    },
+    {
+      "fileName": "as019",
+      "itemName_en": "Potion of Quickening",
+      "itemName_de": "Beschleunigungstrank",
+      "type": "potion_buff",
+      "price": "650"
+    },
+    {
+      "fileName": "as020",
+      "itemName_en": "Potion of Clarity",
+      "itemName_de": "Klarheitstrank",
+      "type": "potion_heal",
+      "price": "250"
+    },
+    {
+      "fileName": "as021",
+      "itemName_en": "Potion of Luck",
+      "itemName_de": "Glückstrank",
+      "type": "potion_buff",
+      "price": "125"
+    },
+    {
+      "fileName": "as022",
+      "itemName_en": "Potion of Echo",
+      "itemName_de": "Trank des Echos",
+      "type": "potion_buff",
+      "price": "315"
+    },
+    {
+      "fileName": "as023",
+      "itemName_en": "Potion of Reflex",
+      "itemName_de": "Reflextrank",
+      "type": "potion_buff",
+      "price": "300"
+    },
+    {
+      "fileName": "as024",
+      "itemName_en": "Brined Bullyweed",
+      "itemName_de": "Eingelegte Raufkräuter",
+      "type": "potion_buff",
+      "price": "210"
+    },
+    {
+      "fileName": "as026",
+      "itemName_en": "Tonic of Frost Hide",
+      "itemName_de": "Tonikum der Frosthaut",
+      "type": "potion_buff",
+      "price": "350"
+    },
+    {
+      "fileName": "as027",
+      "itemName_en": "Portation of Icy Rage",
+      "itemName_de": "Trank der eisigen Wut",
+      "type": "potion_buff",
+      "price": "450"
+    },
+    {
+      "fileName": "as028",
+      "itemName_en": "Wisp of Sylvan Grace",
+      "itemName_de": "Hauch der Sylvanischen Anmut",
+      "type": "potion_buff",
+      "price": "550"
+    },
+    {
+      "fileName": "as029",
+      "itemName_en": "Etten Mead",
+      "itemName_de": "Etten-Met",
+      "type": "potion_heal",
+      "price": "35"
+    },
+    {
+      "fileName": "as030",
+      "itemName_en": "Elixir of Battle",
+      "itemName_de": "Kampfelixier",
+      "type": "potion_buff",
+      "price": "350"
+    },
+    {
+      "fileName": "as031",
+      "itemName_en": "Lesser Potion of Magic",
+      "itemName_de": "Kleiner Magietrank",
+      "type": "potion_buff",
+      "price": "200"
+    },
+    {
+      "fileName": "as032",
+      "itemName_en": "Potion of Secrets",
+      "itemName_de": "Trank der Geheimnisse",
+      "type": "potion_buff",
+      "price": "450"
+    },
+    {
+      "fileName": "as033",
+      "itemName_en": "Potion of Safe Passage",
+      "itemName_de": "Trank des sicheren Weges",
+      "type": "potion_buff",
+      "price": "280"
+    },
+    {
+      "fileName": "as034",
+      "itemName_en": "Potion of Sylvan Grace",
+      "itemName_de": "Trank der Sylvanischen Anmut",
+      "type": "potion_buff",
+      "price": "500"
+    },
+    {
+      "fileName": "as035",
+      "itemName_en": "New Moon Elixir",
+      "itemName_de": "Elixier des Neumonds",
+      "type": "potion_buff",
+      "price": "400"
+    },
+    {
+      "fileName": "as036",
+      "itemName_en": "Elixir of Restoration",
+      "itemName_de": "Elixier der Wiederherstellung",
+      "type": "potion_heal",
+      "price": "800"
+    },
+    {
+      "fileName": "as037",
+      "itemName_en": "Sylvan Port",
+      "itemName_de": "Sylvanischer Likör",
+      "type": "potion_heal",
+      "price": "85"
+    },
+    {
+      "fileName": "nc001",
+      "itemName_en": "Bone Sickle",
+      "itemName_de": "Knochensichel",
+      "type": "weapon_one_hand",
+      "requirements": {
+        "classRestriction": "NECROMANCER"
+      },
+      "price": "0",
+      "effects": [
+        {
+          "key": "bone_sickle"
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "nc002",
+      "itemName_en": "Bone Shield",
+      "itemName_de": "Knochenschild",
+      "type": "armor_shield",
+      "requirements": {
+        "classRestriction": "NECROMANCER"
+      },
+      "price": "0",
+      "effects": [
+        {
+          "key": "bone_shield"
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "nc003",
+      "itemName_en": "Ritual Dagger",
+      "itemName_de": "Ritualdolch",
+      "type": "weapon_one_hand",
+      "requirements": {
+        "classRestriction": "NECROMANCER"
+      },
+      "price": "0",
+      "effects": [
+        {
+          "key": "ritual_dagger"
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "nc004",
+      "itemName_en": "Corpse Scythe",
+      "itemName_de": "Leichensense",
+      "type": "weapon_two_hand",
+      "requirements": {
+        "classRestriction": "NECROMANCER"
+      },
+      "price": "0",
+      "effects": [
+        {
+          "key": "corpse_scythe"
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar001",
+      "itemName_en": "Borin's Armor",
+      "itemName_de": "Borins Rüstung",
+      "type": "armor_armor",
+      "price": "0",
+      "def": 2,
+      "requirements": {
+        "allowedClasses": [
+          "BARBARIAN",
+          "ELF",
+          "DWARF",
+          "ROGUE",
+          "KNIGHT",
+          "WITCH",
+          "MONK",
+          "EXPLORER",
+          "BERSERKER",
+          "RANGER",
+          "NECROMANCER",
+          "PRIVATEER",
+          "NINJA",
+          "DRUID",
+          "BARD",
+          "TEMPLAR"
+        ]
+      },
+      "effects": [
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar002",
+      "itemName_en": "Spirit Blade",
+      "itemName_de": "Geisterschwert",
+      "type": "weapon_one_hand",
+      "price": "0",
+      "atk": 3,
+      "requirements": {
+        "allowedClasses": [
+          "BARBARIAN",
+          "ELF",
+          "DWARF",
+          "ROGUE",
+          "KNIGHT",
+          "WITCH",
+          "MONK",
+          "EXPLORER",
+          "BERSERKER",
+          "RANGER",
+          "NECROMANCER",
+          "PRIVATEER",
+          "NINJA",
+          "DRUID",
+          "BARD",
+          "TEMPLAR"
+        ]
+      },
+      "effects": [
+        {
+          "key": "against_undead",
+          "value": 1
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar003",
+      "itemName_en": "Orc's Bane",
+      "itemName_de": "Fluch der Orks",
+      "type": "weapon_one_hand",
+      "price": "0",
+      "atk": 2,
+      "requirements": {
+        "allowedClasses": [
+          "BARBARIAN",
+          "ELF",
+          "DWARF",
+          "ROGUE",
+          "KNIGHT",
+          "WITCH",
+          "MONK",
+          "EXPLORER",
+          "BERSERKER",
+          "RANGER",
+          "NECROMANCER",
+          "PRIVATEER",
+          "NINJA",
+          "DRUID",
+          "BARD",
+          "TEMPLAR"
+        ]
+      },
+      "effects": [
+        {
+          "key": "against_orcs"
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar004",
+      "itemName_en": "Longsword of Fortune",
+      "itemName_de": "Langschwert des Glücks",
+      "type": "weapon_one_hand",
+      "price": "0",
+      "atk": 3,
+      "requirements": {
+        "allowedClasses": [
+          "BARBARIAN",
+          "ELF",
+          "DWARF",
+          "ROGUE",
+          "KNIGHT",
+          "WITCH",
+          "MONK",
+          "EXPLORER",
+          "BERSERKER",
+          "RANGER",
+          "NECROMANCER",
+          "PRIVATEER",
+          "NINJA",
+          "DRUID",
+          "BARD",
+          "TEMPLAR"
+        ]
+      },
+      "effects": [
+        {
+          "key": "diagonal"
+        },
+        {
+          "key": "reroll_attack",
+          "value": 1
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar005",
+      "itemName_en": "Phantom Blade",
+      "itemName_de": "Phantomklinge",
+      "type": "weapon_one_hand",
+      "price": "0",
+      "atk": 1,
+      "effects": [
+        {
+          "key": "ignore_defense"
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar006",
+      "itemName_en": "Wizard's Staff",
+      "itemName_de": "Stab des Zauberers",
+      "type": "weapon_two_hand",
+      "price": "0",
+      "atk": 2,
+      "effects": [
+        {
+          "key": "diagonal"
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar007",
+      "itemName_en": "Staff of Magic",
+      "itemName_de": "Stab der Magie",
+      "type": "weapon_two_hand",
+      "price": "0",
+      "effects": [
+        {
+          "key": "dual_cast"
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar008",
+      "itemName_en": "Telekinesis Rod",
+      "itemName_de": "Telekinese-Stab",
+      "type": "weapon_two_hand",
+      "price": "0",
+      "effects": [
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar009",
+      "itemName_en": "Bone Wand",
+      "itemName_de": "Knochenstab",
+      "type": "weapon_one_hand",
+      "price": "0",
+      "effects": [
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar010",
+      "itemName_en": "Ancient Staff",
+      "itemName_de": "Antiker Stab",
+      "type": "weapon_two_hand",
+      "price": "0",
+      "requirements": {
+        "classRestriction": "ELF"
+      },
+      "effects": [
+        {
+          "key": "reflect_spells"
+        },
+        {
+          "key": "charge",
+          "value": 5
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar011",
+      "itemName_en": "Elven Bow of Vengeance",
+      "itemName_de": "Elfenbogen der Rache",
+      "type": "weapon_two_hand",
+      "price": "0",
+      "requirements": {
+        "classRestriction": "ELF"
+      },
+      "effects": [
+        {
+          "key": "charge",
+          "value": 4
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar012",
+      "itemName_en": "Wizard's Cloak",
+      "itemName_de": "Mantel des Zauberers",
+      "type": "armor_cloak",
+      "price": "0",
+      "def": 1,
+      "requirements": {
+        "classRestriction": "WIZARD"
+      },
+      "effects": [
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar013",
+      "itemName_en": "Elven Bracers",
+      "itemName_de": "Elfen-Armschutz",
+      "type": "armor_gloves",
+      "price": "0",
+      "requirements": {
+        "classRestriction": "ELF"
+      },
+      "effects": [
+        {
+          "key": "body",
+          "value": 2
+        },
+        {
+          "key": "mind",
+          "value": 1
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar014",
+      "itemName_en": "Bracelet of Cold",
+      "itemName_de": "Armband der Kälte",
+      "type": "armor_gloves",
+      "price": "0",
+      "effects": [
+        {
+          "key": "immune_cold"
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar015",
+      "itemName_en": "Bangle of Healing",
+      "itemName_de": "Armreif der Heilung",
+      "type": "armor_gloves",
+      "price": "0",
+      "effects": [
+        {
+          "key": "heal",
+          "value": 2
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar016",
+      "itemName_en": "Amulet of the North",
+      "itemName_de": "Amulett des Nordens",
+      "type": "miscellaneous_amulet",
+      "price": "0",
+      "requirements": {
+        "classRestriction": "BARBARIAN"
+      },
+      "effects": [
+        {
+          "key": "body",
+          "value": 2
+        },
+        {
+          "key": "mind",
+          "value": 1
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar017",
+      "itemName_en": "Talisman of Wisdom",
+      "itemName_de": "Amulett der Weisheit",
+      "type": "miscellaneous_amulet",
+      "price": "0",
+      "effects": [
+        {
+          "key": "mind",
+          "value": 1
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar018",
+      "itemName_en": "Ring of Magic",
+      "itemName_de": "Ring der Magie",
+      "type": "miscellaneous_ring",
+      "price": "0",
+      "effects": [
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar019",
+      "itemName_en": "Ring of Warmth",
+      "itemName_de": "Ring der Wärme",
+      "type": "miscellaneous_ring",
+      "price": "0",
+      "effects": [
+        {
+          "key": "immune_cold"
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar020",
+      "itemName_en": "Ring of Fire",
+      "itemName_de": "Ring des Feuers",
+      "type": "miscellaneous_ring",
+      "price": "0",
+      "effects": [
+        {
+          "key": "ignore_fire"
+        },
+        {
+          "key": "charge",
+          "value": 2
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar021",
+      "itemName_en": "Ring of Return",
+      "itemName_de": "Ring der Rückkehr",
+      "type": "miscellaneous_ring",
+      "price": "0",
+      "effects": [
+        {
+          "key": "charge",
+          "value": 1
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar022",
+      "itemName_en": "Elven Boots",
+      "itemName_de": "Elfenstiefel",
+      "type": "armor_boots",
+      "price": "0",
+      "requirements": {
+        "classRestriction": "ELF"
+      },
+      "effects": [
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar023",
+      "itemName_en": "Swift Snowshoes",
+      "itemName_de": "Schnelle Schneeschuhe",
+      "type": "armor_boots",
+      "price": "0",
+      "effects": [
+        {
+          "key": "movement_cold",
+          "value": 2
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar024",
+      "itemName_en": "Hare Boots",
+      "itemName_de": "Hasenstiefel",
+      "type": "armor_boots",
+      "price": "0",
+      "effects": [
+        {
+          "key": "artifact",
+          "value": 2
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar025",
+      "itemName_en": "Celestial Orb",
+      "itemName_de": "Himmelskugel",
+      "type": "miscellaneous",
+      "price": "0",
+      "effects": [
+        {
+          "key": "absorb_mind"
+        },
+        {
+          "key": "charge",
+          "value": 4
+        },
+        {
+          "key": "consumable"
+        },
+        {
+          "key": "artifact",
+          "value": 1
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar026",
+      "itemName_en": "Antidote Quill",
+      "itemName_de": "Gegengift-Feder",
+      "type": "miscellaneous",
+      "price": "0",
+      "effects": [
+        {
+          "key": "consumable"
+        },
+        {
+          "key": "artifact",
+          "value": 2
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar027",
+      "itemName_en": "Magic Throwing Dagger",
+      "itemName_de": "Magischer Wurfdolch",
+      "type": "miscellaneous",
+      "price": "0",
+      "effects": [
+        {
+          "key": "consumable"
+        },
+        {
+          "key": "artifact",
+          "value": 2
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "ar028",
+      "itemName_en": "Dust of Vanishing",
+      "itemName_de": "Staub des Verschwindens",
+      "type": "miscellaneous",
+      "price": "0",
+      "effects": [
+        {
+          "key": "consumable"
+        },
+        {
+          "key": "artifact",
+          "value": 2
+        },
+        {
+          "key": "not_for_sale"
+        }
+      ]
+    },
+    {
+      "fileName": "fd002",
+      "itemName_en": "Elven Cloak",
+      "itemName_de": "Elfenmantel",
+      "type": "miscellaneous",
+      "effects": [
+        {
+          "key": "consumable"
+        },
+        {
+          "key": "charge",
+          "value": 3
+        },
+        {
+          "key": "not_for_sale"
+        },
+        {
+          "key": "find_card"
+        }
+      ],
+      "price": "0"
+    }
+  ]
+}
