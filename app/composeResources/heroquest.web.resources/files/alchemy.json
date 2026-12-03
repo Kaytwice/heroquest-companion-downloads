@@ -1,0 +1,139 @@
+{
+	"_hinweis": "Rezepte und Experimentier-Tabelle des Anwenders (27.11.2026, Entwurf 2, Blatt 2 von 3). W100 = 2×W10 (Zehner, Einer). Trank-IDs wie in PotionCatalog. check: intelligence = Spieler bestätigt die Probe; brewmaster = Braumeisterbrief des Helden (Pflicht vor dem ersten Brauen, licensePrice Gold; Anwender 28.11.2026). Kräuterbeutel gestrichen (Anwender 28.11.2026).",
+	"placeholder": false,
+	"licensePrice": 200,
+	"die": 100,
+	"recipes": [
+		{
+			"ingredients": 2,
+			"potions": [
+				"as012"
+			]
+		},
+		{
+			"ingredients": 3,
+			"potions": [
+				"heiltrank_w6"
+			]
+		},
+		{
+			"ingredients": 4,
+			"potions": [
+				"as036"
+			]
+		},
+		{
+			"ingredients": 5,
+			"potions": [
+				"elixir"
+			]
+		}
+	],
+	"roll": [
+		{
+			"from": 1,
+			"to": 40,
+			"outcome": "neutral",
+			"potions": 1,
+			"text_de": "Zufrieden blickst du in die flüssige Lösung, die vor dir im Tiegel vor sich hin blubbert. Das Gesöff wurde nach Original-Rezeptur gebraut und bereichert dich um die Füllung einer Phiole.",
+			"text_en": "You gaze contentedly at the liquid bubbling away in the crucible. The brew follows the original recipe and fills one vial."
+		},
+		{
+			"from": 41,
+			"to": 45,
+			"outcome": "good",
+			"potions": 1,
+			"text_de": "Schon beim Zerdrücken der Zutaten im Mörser – einem alten Totenschädel – steigen die ersten heilsamen Dämpfe auf. Du bekommst nicht nur den Trank, sondern spürst auch sofort seine Wirkung.",
+			"text_en": "As you crush the ingredients in the mortar – an old skull – the first healing vapours rise. You get the potion and feel its effect at once."
+		},
+		{
+			"from": 46,
+			"to": 50,
+			"outcome": "good",
+			"potions": 2,
+			"text_de": "Heureka! Der Tiegel kocht ja gleich über! Die Menge reicht für 2 Phiolen. Teile sie mit einem Bedürftigen.",
+			"text_en": "Eureka! The crucible is about to boil over! There is enough for 2 vials. Share one with someone in need."
+		},
+		{
+			"from": 51,
+			"to": 55,
+			"outcome": "neutral",
+			"potions": 1,
+			"check": "intelligence",
+			"text_de": "Verdammt nochmal! In welcher Reihenfolge musste man die Zutaten mischen? Mit deiner Intelligenzprobe erinnerst du dich wieder – der Trank gelingt.",
+			"text_en": "Blast! In what order did the ingredients go in? Your intelligence test jogs your memory – the potion succeeds.",
+			"failText_de": "Verdammt nochmal! Die Reihenfolge fällt dir nicht mehr ein. Das Gemisch wird zu einer zähen Paste, die du bestenfalls zum Stiefelputzen nutzen kannst.",
+			"failText_en": "Blast! You can't remember the order. The mixture turns into a sticky paste, good for polishing boots at best."
+		},
+		{
+			"from": 56,
+			"to": 60,
+			"outcome": "bad",
+			"potions": 0,
+			"text_de": "Dir fällt die ungewöhnliche Färbung auf – eine Zutat war wohl schlecht. Du gehst kein Risiko ein und kippst das Gebräu in einen alten Blechkübel, der sich zischend zu einem gleißenden Metallklumpen verformt.",
+			"text_en": "You notice an odd colour – one ingredient must have gone bad. You take no risks and pour the brew into an old tin bucket, which hisses and melts into a glowing lump of metal."
+		},
+		{
+			"from": 61,
+			"to": 70,
+			"outcome": "bad",
+			"potions": 1,
+			"check": "brewmaster",
+			"failReroll": true,
+			"text_de": "Dank deines Braumeisterbriefs gelingt dir der Trank aus diesen Zutaten.",
+			"text_en": "Thanks to your brewmaster's certificate, you manage to brew the potion from these ingredients.",
+			"failText_de": "Ohne Braumeister-Schule macht der Versuch nur „kluch“. Würfle noch einmal auf die Experimentier-Tabelle.",
+			"failText_en": "Without the brewmaster school the attempt just goes “splurt”. Roll again on the experiment table."
+		},
+		{
+			"from": 71,
+			"to": 75,
+			"outcome": "bad",
+			"potions": 1,
+			"randomPotion": true,
+			"text_de": "Nein, nein, oh nein! Ein Fehler in der Prozedur – das ist nicht der begehrte Zaubertrank. Vor dir köchelt irgendein beliebiger Trank.",
+			"text_en": "No, no, oh no! A slip in the procedure – this isn't the potion you wanted. Some random potion simmers before you."
+		},
+		{
+			"from": 76,
+			"to": 80,
+			"outcome": "good",
+			"potions": 0,
+			"gold": 200,
+			"text_de": "Ei der Daus! Statt eines Zaubertranks bildet sich eine metallische, gelblich glänzende Masse. Völlig zufällig ist dir die Herstellung von Gold gelungen: ein Goldklumpen im Wert von 200 Golddublonen.",
+			"text_en": "Well I never! Instead of a potion, a gleaming yellow metal forms. By pure chance you've made gold: a nugget worth 200 gold."
+		},
+		{
+			"from": 81,
+			"to": 85,
+			"outcome": "bad",
+			"potions": 0,
+			"text_de": "Verdammt, da ist etwas schiefgegangen. Die Paste ist Gift, das du auf bis zu 5 Pfeile oder Bolzen streichen kannst. Kann ein Treffer damit nicht abgewehrt werden, verliert das Opfer einen zusätzlichen Körperkraftpunkt.",
+			"text_en": "Blast, something went wrong. The paste is poison you can smear on up to 5 arrows or bolts. If a hit with one isn't defended, the victim loses an extra Body Point."
+		},
+		{
+			"from": 86,
+			"to": 90,
+			"outcome": "bad",
+			"potions": 0,
+			"text_de": "Verdammt, da ist etwas schiefgegangen. Die Paste ist Sprengstoff, den du auf bis zu 5 Pfeile oder Bolzen streichen kannst. Bei einem Angriff mit so einem Geschoss darfst du zwei zusätzliche Kampfwürfel werfen.",
+			"text_en": "Blast, something went wrong. The paste is explosive you can smear on up to 5 arrows or bolts. An attack with one lets you roll two extra combat dice."
+		},
+		{
+			"from": 91,
+			"to": 95,
+			"outcome": "bad",
+			"potions": 0,
+			"text_de": "Oh je, das sieht nicht nach dem aus, was es sein soll. Das Gesöff kannst du nur noch in den Donnerbalken schütten. Mit etwas mehr Mühe und Geschick klappt es vielleicht beim nächsten Mal.",
+			"text_en": "Oh dear, that doesn't look like it should. The brew is only fit for the privy. With a bit more care it might work next time."
+		},
+		{
+			"from": 96,
+			"to": 100,
+			"outcome": "bad",
+			"potions": 0,
+			"text_de": "Du Schlampe! Zu viel Hitze – eine Explosion. Die Zutaten kleben an der Wand und du liegst unter dem umgestürzten Alchemistentisch. Bestehe eine Kraftprobe, sonst kostet dich die Befreiung einen Körperkraftpunkt. Zutaten und Geräte sind völlig zerstört.",
+			"text_en": "Sloppy! Too much heat – an explosion. The ingredients stick to the wall and you lie under the overturned alchemist's table. Pass a strength test or freeing yourself costs a Body Point. Ingredients and equipment are destroyed."
+		}
+	]
+}
