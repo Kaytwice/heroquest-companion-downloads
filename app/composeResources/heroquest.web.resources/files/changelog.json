@@ -1,0 +1,444 @@
+{
+	"entries": [
+		{
+			"id": "2026-12-04b",
+			"date": "04.12.2026",
+			"title_de": "Browser: Hilfe, wenn HeroQuest nicht startet",
+			"title_en": "Browser: help when HeroQuest won't start",
+			"items_de": [
+				"Verbessert: Startet HeroQuest im Browser nicht, siehst du jetzt den Grund statt einer leeren Seite. Brach der letzte Start ab (oft fehlt dem iPhone Speicher), sagt dir die Seite, was du tun kannst, und startet auf Knopfdruck neu.",
+				"Neu: Unter „Startet nicht? Zur Diagnose“ prüft die Seite dein iPhone (Safari-Version, Grafik, Laden der App, Verbindung zum Spielserver). Mach davon einen Screenshot und schick ihn deinem Spielleiter."
+			],
+			"items_en": [
+				"Improved: If HeroQuest doesn't start in the browser, you now see the reason instead of a blank page. If the last start was interrupted (often the iPhone is short on memory), the page tells you what to do and starts again at the tap of a button.",
+				"New: “Not starting? Open diagnostics” checks your iPhone (Safari version, graphics, loading the app, connection to the game server). Take a screenshot and send it to your game master."
+			]
+		},
+		{
+			"id": "2026-12-04",
+			"date": "04.12.2026",
+			"title_de": "HeroQuest gibt es jetzt auch im Browser",
+			"title_en": "HeroQuest is now in the browser too",
+			"items_de": [
+				"Neu: Wer ein iPhone hat, spielt jetzt im Browser mit – Safari ab iOS 18.2: https://kaytwice.github.io/heroquest-companion-downloads/app/ Dort mit deinem Konto anmelden und über „Teilen → Zum Home-Bildschirm“ wie eine App starten.",
+				"Neu: Im Browser gibt es alles, was du am Tisch brauchst: Heldenbogen, Stadt mit allen Gebäuden, Inventar, Abenteuer, Zauber und Party. Es sind dieselben Helden, dasselbe Gold und dieselbe Party wie in der App."
+			],
+			"items_en": [
+				"New: Players with an iPhone can now join in the browser – Safari on iOS 18.2 or later: https://kaytwice.github.io/heroquest-companion-downloads/app/ Sign in with your account and use “Share → Add to Home Screen” to start it like an app.",
+				"New: The browser has everything you need at the table: hero sheet, the town with all buildings, inventory, adventures, spells and party. Same heroes, same gold and same party as in the app."
+			]
+		},
+		{
+			"id": "2026-12-01b",
+			"date": "01.12.2026",
+			"title_de": "Totenbeschwörer mit Schild",
+			"title_en": "Necromancer with shield",
+			"items_de": [
+				"Behoben: Der Totenbeschwörer kann Armschienen und einen Schild jetzt gleichzeitig tragen, so wie es auf seiner Klassenkarte steht. Bisher sperrten die Armschienen das Schild – auch bei bestehenden Helden geht das jetzt."
+			],
+			"items_en": [
+				"Fixed: The necromancer can now wear bracers and a shield at the same time, as his class card says. Until now the bracers blocked the shield – this now works for existing heroes too."
+			]
+		},
+		{
+			"id": "2026-12-01",
+			"date": "01.12.2026",
+			"title_de": "Zuverlässigere Funde",
+			"title_en": "More reliable finds",
+			"items_de": [
+				"Behoben: Riss die Verbindung kurz ab, kamen Gold, Tränke und Zutaten von der Spielleitung manchmal erst viel später an – oder erst mit dem nächsten Fund. Die App holt den aktuellen Stand jetzt selbst nach: im Abenteuer alle 30 Sekunden, sonst wenn du zur App zurückkehrst oder das Netz wieder da ist."
+			],
+			"items_en": [
+				"Fixed: After a short connection drop, gold, potions and ingredients from the game master sometimes arrived much later – or only with the next find. The app now catches up by itself: every 30 seconds during an adventure, otherwise when you return to the app or the network is back."
+			]
+		},
+		{
+			"id": "2026-11-29d",
+			"date": "29.11.2026",
+			"title_de": "Weniger Tippen",
+			"title_en": "Fewer taps",
+			"items_de": [
+				"Geändert: Tränke im Inventar zählen sofort – „Speichern“ gibt es nicht mehr. Vertippt? „Rückgängig“ in der Meldung.",
+				"Neu: Auf der Tränke-Seite siehst du jetzt auch, wie viele Tränke im Lagerhaus liegen.",
+				"Geändert: Zutaten zählen ebenfalls sofort, ohne „Speichern“.",
+				"Geändert: Deine Ausrüstungs-Sets findest du jetzt im Inventar (Knopf unten), nicht mehr im Lagerhaus. Deine gespeicherten Sets bleiben erhalten.",
+				"Behoben: Trinkst du im Abenteuer schnell hintereinander, springt die Anzahl nicht mehr auf alte Zahlen zurück.",
+				"Behoben: „Trank hinzufügen“ ist wieder gut lesbar, und lange Tranknamen werden nicht mehr mitten im Wort getrennt."
+			],
+			"items_en": [
+				"Changed: Potions in your inventory count right away – there is no “Save” anymore. Mistyped? Use “Undo” in the message.",
+				"New: The potions page now also shows how many potions are in the warehouse.",
+				"Changed: Ingredients also count right away, without “Save”.",
+				"Changed: Your equipment sets are now in the inventory (button at the bottom), no longer in the warehouse. Your saved sets are kept.",
+				"Fixed: Drinking quickly during an adventure no longer makes the count jump back to old numbers.",
+				"Fixed: “Add potion” is readable again, and long potion names no longer break in the middle of a word."
+			]
+		},
+		{
+			"id": "2026-11-29c",
+			"date": "29.11.2026",
+			"title_de": "Ruhigeres Design",
+			"title_en": "Calmer design",
+			"items_de": [
+				"Geändert: Knöpfe wie Trinken, Einsetzen, Lesen, Lernen, Kaufen oder Mitnehmen sind jetzt tintenbraun statt rot. Rot steht nur noch für Gefahr – etwa Held töten, Gescheitert oder Gold abziehen.",
+				"Geändert: Alle Fenster und Rückfragen sind jetzt einheitlich dunkel mit Goldrand. Auch Zauber, Kirche, Braukessel, Ruhmeshalle und „Was ist neu“ blenden am Spieltisch nicht mehr."
+			],
+			"items_en": [
+				"Changed: Buttons such as Drink, Use, Read, Learn, Buy or Take are now ink brown instead of red. Red now only means danger – like killing a hero, Failed or taking gold away.",
+				"Changed: All windows and confirmations are now dark with a gold frame. Spells, church, cauldron, hall of fame and “What’s new” no longer glare at the table."
+			]
+		},
+		{
+			"id": "2026-11-29b",
+			"date": "29.11.2026",
+			"title_de": "Leichterer Einstieg",
+			"title_en": "Easier start",
+			"items_de": [
+				"Verbessert: Ohne Held sagt dir das Stadttor jetzt, was zu tun ist, und hat einen Knopf „Held erschaffen“.",
+				"Verbessert: Bei der Heldenerstellung wählst du die Klasse aus Bildern. Zu jeder Klasse siehst du eine kurze Beschreibung, ihre Werte und ob sie zaubert oder mit zwei Waffen kämpft."
+			],
+			"items_en": [
+				"Improved: Without a hero, the town gate now tells you what to do and has a “Create hero” button.",
+				"Improved: When creating a hero you pick the class from pictures. Each class shows a short description, its stats and whether it casts spells or fights with two weapons."
+			]
+		},
+		{
+			"id": "2026-11-29",
+			"date": "29.11.2026",
+			"title_de": "Neues Spielleiter-Pult",
+			"title_en": "New game master desk",
+			"items_de": [
+				"Neu: Spielleiter finden das Pult jetzt direkt im Menü unter „Spielleitung“ – es öffnet gleich die zuletzt geleitete Party.",
+				"Neu: Im Pult siehst du bei jedem Helden Körperkraft, Intelligenz und Tränke; gefallene Helden sind markiert.",
+				"Geändert: Beute wird sofort gutgeschrieben, sobald die Spielleitung ein Monster antippt – „Beute speichern“ gibt es nicht mehr. Vertippt? „Rückgängig“ in der Meldung.",
+				"Neu: Beim Beenden einer Quest zeigt das Pult, wie viel Gold jeder Held in der Quest bekommen hat, und die Summe.",
+				"Verbessert: Monster tragen Namen und Goldspanne, die Werkzeuge sind beschriftet.",
+				"Geändert: „Zerstören“ ist kein Reiter mehr neben den Funden, sondern ein eigener roter Knopf im Fund-Fenster.",
+				"Behoben: Tippst du im Abenteuer schnell auf Körperkraft hoch und runter, springt der Wert nicht mehr auf alte Zahlen zurück."
+			],
+			"items_en": [
+				"New: Game masters find the desk right in the menu under “Game master” – it opens the party you led last.",
+				"New: The desk shows body points, mind points and potions for every hero; fallen heroes are marked.",
+				"Changed: Loot is credited as soon as the game master taps a monster – there is no “Save loot” anymore. Mistyped? Use “Undo” in the message.",
+				"New: When a quest ends, the desk shows how much gold each hero earned in the quest, plus the total.",
+				"Improved: Monsters show their name and gold range, and the tools are labelled.",
+				"Changed: “Destroy” is no longer a tab next to the finds but its own red button in the find window.",
+				"Fixed: Tapping body points up and down quickly during an adventure no longer jumps back to old values."
+			]
+		},
+		{
+			"id": "2026-11-28d",
+			"date": "28.11.2026",
+			"title_de": "Braumeisterbrief beim Alchemisten",
+			"title_en": "Brewmaster's certificate at the alchemist",
+			"items_de": [
+				"Neu: Brauen geht nur noch mit Braumeisterbrief. Der Alchemist bietet ihn dir beim ersten Besuch am Braukessel für 200 Gold an. Er gilt für deinen Helden, solange er lebt – auch bestehende Helden brauchen ihn einmal.",
+				"Geändert: Den Kräuterbeutel gibt es nicht mehr. Bei 56–60 ist eine Zutat schlecht und der Trank misslingt.",
+				"Geändert: Mit Braumeisterbrief gelingt dir bei 61–70 der Trank, statt neu zu würfeln."
+			],
+			"items_en": [
+				"New: Brewing now requires a brewmaster's certificate. The alchemist offers it for 200 gold the first time you use the cauldron. It belongs to your hero for life – existing heroes need one too.",
+				"Changed: The herb pouch is gone. On 56–60 an ingredient has gone bad and the potion fails.",
+				"Changed: With the brewmaster's certificate a roll of 61–70 now gives you the potion instead of a re-roll."
+			]
+		},
+		{
+			"id": "2026-11-28c",
+			"date": "28.11.2026",
+			"title_de": "Zutaten selbst zählen",
+			"title_en": "Count your own ingredients",
+			"items_de": [
+				"Neu: Im Inventar tippst du auf den Beutel und zählst deine Zutaten mit − und + selbst – auch mitten im Abenteuer.",
+				"Neu: Zutaten lassen sich an Mitspieler deiner Party verschenken – so kommt ihr zusammen schneller aufs Elixier des Lebens."
+			],
+			"items_en": [
+				"New: Tap the bag in your inventory to count your ingredients yourself with − and + – even mid-adventure.",
+				"New: Give ingredients to players in your party – pool them to reach the elixir of life sooner."
+			]
+		},
+		{
+			"id": "2026-11-28b",
+			"date": "28.11.2026",
+			"title_de": "Zauberwirkung im Abenteuer",
+			"title_en": "Spell effects during adventures",
+			"items_de": [
+				"Neu: Im Abenteuer steht neben jeder Zauberschule ein ⓘ. Tippe darauf, um nachzulesen, was deine Zauber dieser Schule bewirken."
+			],
+			"items_en": [
+				"New: During adventures there is an ⓘ next to each school of magic. Tap it to read what your spells of that school do."
+			]
+		},
+		{
+			"id": "2026-11-28",
+			"date": "28.11.2026",
+			"title_de": "Elfenzauber, neue Schriftrollen und Portraits",
+			"title_en": "Elven magic, new scrolls and portraits",
+			"items_de": [
+				"Geändert: Elfen mit Elfenzauber kennen zu Beginn 3 zufällige der 7 Zauber und lernen nach je 3 geschafften Quests einen weiteren. Bei bestehenden Elfen zählen die bisher geschafften Quests schon mit – im Zauberbuch steht, wann der nächste Zauber kommt.",
+				"Neu: In der Kirche gibt es fünf weitere Schriftrollen: Wärme, Psychische Genesung, Tapferkeit, Granithaut und Schlafzauber.",
+				"Geändert: Gefundene Schriftrollen kannst du nicht mehr verkaufen, gekaufte schon. Beim Lesen und Verschenken werden zuerst die gefundenen verbraucht.",
+				"Neu: Eigene Portraits für Ninja, Druide, Barde, Tempelritter und Waldläufer."
+			],
+			"items_en": [
+				"Changed: Elves with elven magic start with 3 random spells out of 7 and learn another one every 3 completed quests. Existing elves already count the quests they have completed – the spellbook shows when the next spell arrives.",
+				"New: The church sells five more scrolls: Warmth, Psychic Recovery, Courage, Rock Skin and Sleep.",
+				"Changed: Scrolls you found can no longer be sold, bought ones still can. Reading and gifting use up found scrolls first.",
+				"New: Dedicated portraits for the ninja, druid, bard, templar and ranger."
+			]
+		},
+		{
+			"id": "2026-11-27b",
+			"date": "27.11.2026",
+			"title_de": "Die echten Braurezepte",
+			"title_en": "The real brewing recipes",
+			"items_de": [
+				"Neu: Gegengift (2 Zutaten), Heiltrank (3), Elixier der Wiederherstellung (4) und Elixier des Lebens (5).",
+				"Neu: Gebraut wird jetzt mit dem W100 auf der Experimentier-Tabelle – zwei W10 für Zehner und Einer. Mit Glück gibt es zwei Tränke oder einen Goldklumpen, mit Pech Gift, Sprengstoff oder eine Explosion.",
+				"Bei der Intelligenzprobe fragt der Kessel, ob du sie am Tisch bestanden hast."
+			],
+			"items_en": [
+				"New: Antidote (2 ingredients), healing potion (3), elixir of restoration (4) and elixir of life (5).",
+				"New: Brewing now uses a d100 on the experiment table – two d10 for tens and ones. With luck you get two potions or a gold nugget, with bad luck poison, explosives or an explosion.",
+				"For the intelligence test, the cauldron asks whether you passed it at the table."
+			]
+		},
+		{
+			"id": "2026-11-27",
+			"date": "27.11.2026",
+			"title_de": "Aufgeräumter Brauen-Knopf",
+			"title_en": "Tidier brew button",
+			"items_de": [
+				"Verbessert: Beim Alchemisten ist der Brauen-Knopf jetzt ein Trank-Symbol mit der Zahl deiner Zutaten. Der Titel „Alchemist“ wird nicht mehr abgeschnitten.",
+				"Behoben: TalkBack liest den Brauen-Knopf als einen einzigen Knopf vor, samt Anzahl der Zutaten."
+			],
+			"items_en": [
+				"Improved: At the alchemist the brew button is now a potion icon showing how many ingredients you have. The “Alchemist” title is no longer cut off.",
+				"Fixed: TalkBack reads the brew button as a single button, including the number of ingredients."
+			]
+		},
+		{
+			"id": "2026-11-26",
+			"date": "26.11.2026",
+			"title_de": "Zutaten, Braukessel und Update-Hinweis",
+			"title_en": "Ingredients, cauldron and update notice",
+			"items_de": [
+				"Neu: Alchemistische Zutaten! Die Spielleitung gibt sie dir im Abenteuer, im Inventar siehst du sie im Beutel.",
+				"Neu: Beim Alchemisten braust du aus Zutaten Tränke – tippe oben auf „Brauen“, wähle einen Trank und würfle mit dem W10. Die Rezepte sind noch vorläufig.",
+				"Neu: Echte 3D-Würfel! Im Braukessel und in der Taverne fallen die Würfel, springen auf und bleiben auf deinem Wurf liegen.",
+				"Behoben: Wer die App schon offen hatte, bekam keinen Hinweis auf eine neue Version. Jetzt erscheint oben rechts „Neue Version verfügbar“ – tippe auf „Aktualisieren“. Beim Start der App kommt wie bisher die Frage."
+			],
+			"items_en": [
+				"New: Alchemical ingredients! The game master gives them to you during adventures; you'll find them in the bag in your inventory.",
+				"New: At the alchemist you can brew potions from ingredients – tap “Brew” at the top, pick a potion and roll the d10. The recipes are provisional for now.",
+				"New: Real 3D dice! In the cauldron and at the tavern the dice tumble, bounce and land on your roll.",
+				"Fixed: If the app was already open, you weren't told about a new version. Now “New version available” appears at the top right – tap “Update”. When the app starts, you're asked as before."
+			]
+		},
+		{
+			"id": "2026-11-25",
+			"date": "25.11.2026",
+			"title_de": "Tränke verschenken, wo du willst",
+			"title_en": "Give potions wherever you are",
+			"items_de": [
+				"Behoben: Die Spielleitung konnte einem Helden mit fünf Tränken einen sechsten als Fund geben. Jetzt erscheint „… trägt schon 5 Tränke.“",
+				"Neu: Tränke kannst du jetzt auch auf der Tränke-Seite im Inventar verschenken – tippe auf das Geschenk neben dem Trank.",
+				"Behoben: Ein Ausrüstungs-Set anzulegen konnte beim ersten Versuch scheitern (z. B. bei schnellem Doppeltipp).",
+				"Taverne und Funde reagieren wieder etwas schneller."
+			],
+			"items_en": [
+				"Fixed: The game master could give a sixth potion as a find to a hero who already had five. Now it says “… already carries 5 potions.”",
+				"New: You can now also give potions away on the potions page in your inventory – tap the gift next to the potion.",
+				"Fixed: Putting on a saved equipment set could fail on the first try (e.g. after a quick double tap).",
+				"Tavern and finds respond a little faster again."
+			]
+		},
+		{
+			"id": "2026-11-24c",
+			"date": "24.11.2026",
+			"title_de": "Nichts geht mehr verloren",
+			"title_en": "Nothing gets lost any more",
+			"items_de": [
+				"Behoben: Ändern zwei Leute gleichzeitig etwas an deinem Helden – etwa die Spielleitung gibt dir einen Fund, während du im Abenteuer tippst –, geht keine der beiden Änderungen mehr verloren.",
+				"Behoben: Kaufen zwei Helden im selben Moment dieselbe Karte, bekommt sie nur einer.",
+				"Texte: „1 Seele“ statt „1 Seelen“, ebenso bei den Pads im Soundboard."
+			],
+			"items_en": [
+				"Fixed: If two people change something on your hero at the same time – say the game master gives you a find while you are tapping in the adventure – neither change gets lost any more.",
+				"Fixed: If two heroes buy the same card at the same moment, only one of them gets it.",
+				"Texts: “1 soul” instead of “1 souls”, and the same for pads in the soundboard."
+			]
+		},
+		{
+			"id": "2026-11-24b",
+			"date": "24.11.2026",
+			"title_de": "Die Spielleitung gibt den Startschuss",
+			"title_en": "The game master gives the signal",
+			"items_de": [
+				"Neu: Die Spielleitung kann die Quest im Dungeon Manager für die ganze Party starten. Dein Handy wechselt dann von selbst ins Abenteuer.",
+				"Neu: Die Spielleitung beendet die Quest auch für alle und wählt dabei „Geschafft“ oder „Gescheitert“. Dein Abenteuer endet dann von selbst, und du bist zurück in der Stadt."
+			],
+			"items_en": [
+				"New: The game master can start the quest for the whole party in the Dungeon Manager. Your phone then switches to the adventure on its own.",
+				"New: The game master also ends the quest for everyone and chooses “Success” or “Failed”. Your adventure then ends on its own and you are back in town."
+			]
+		},
+		{
+			"id": "2026-11-24",
+			"date": "24.11.2026",
+			"title_de": "Die ganze Stadt ist offen",
+			"title_en": "The whole town is open",
+			"items_de": [
+				"Neu: Taverne – würfle einmal zwischen zwei Abenteuern mit dem Wirt um 10, 25 oder 50 Gold. Barden können dort aufspielen und bekommen Gold vom Publikum.",
+				"Neu: Basar – ein fahrender Händler bietet jedem Helden drei seltene Karten an, auch solche, die beim Schmied längst verkauft sind. Nach jedem Abenteuer bringt er neue Ware.",
+				"Neu: Lagerhaus – lagere bis zu 10 Tränke ein, die du nicht tragen kannst, und speichere deine angelegte Ausrüstung als Set (z. B. „Gegen Untote“), um sie später mit einem Tipp wieder anzulegen.",
+				"Neu: Verschenken – Karten aus dem Inventar, Tränke im Abenteuer und Schriftrollen kannst du an einen Helden deiner Party weitergeben.",
+				"Neu: Bekommst du im Dungeon etwas – Ausrüstung, ein Artefakt, einen Trank, eine Schriftrolle oder Gold –, zeigt die App kurz „Du findest …“ und vibriert.",
+				"Neu: Beim Beenden eines Abenteuers wählst du „Geschafft“ oder „Gescheitert“. In der Ruhmeshalle zählen ab jetzt nur geschaffte Abenteuer.",
+				"Neu: Fällt dein Held im Abenteuer, führt der Knopf „Held ist gefallen“ direkt zum Abschied. Danach legst du gleich einen neuen Helden an und kannst deiner alten Party wieder beitreten.",
+				"Spielleitung: Artefakte, Fund-Schriftrollen und das Elixier des Lebens lassen sich jetzt beliebig oft vergeben.",
+				"Verbessert: Party und Dungeon Manager zeigen Änderungen der Mitspieler schneller an.",
+				"Behoben: Meldungen oben rechts verschwanden nicht von selbst und hielten nachfolgende Meldungen auf.",
+				"Behoben: Verkaufte Fundkarten wurden im Laden fälschlich wieder als verfügbar angezeigt."
+			],
+			"items_en": [
+				"New: Tavern – once between two adventures, roll dice with the innkeeper for 10, 25 or 50 gold. Bards can perform there and earn gold from the audience.",
+				"New: Bazaar – a travelling merchant offers each hero three rare cards, even ones the blacksmith sold long ago. He brings new goods after every adventure.",
+				"New: Warehouse – store up to 10 potions you cannot carry, and save your current equipment as a set (e.g. “Against undead”) to put it back on later with one tap.",
+				"New: Giving away – pass cards from your inventory, potions during an adventure and scrolls to a hero in your party.",
+				"New: When you receive something in the dungeon – equipment, an artifact, a potion, a scroll or gold – the app briefly shows “You find …” and vibrates.",
+				"New: When ending an adventure you choose “Success” or “Failed”. From now on only successful adventures count in the Hall of Fame.",
+				"New: If your hero falls during an adventure, the “Hero has fallen” button leads straight to the farewell. Afterwards you create a new hero right away and can rejoin your old party.",
+				"Game master: artifacts, found scrolls and the Elixir of Life can now be given as often as you like.",
+				"Improved: the party and the Dungeon Manager show other players’ changes sooner.",
+				"Fixed: messages at the top right did not disappear on their own and held up the following messages.",
+				"Fixed: sold found cards were wrongly shown as available again in the shop."
+			]
+		},
+		{
+			"id": "2026-11-20",
+			"date": "20.11.2026",
+			"title_de": "Artefakte und Schriftrollen als Fund",
+			"title_en": "Artifacts and scrolls as finds",
+			"items_de": [
+				"Die Spielleitung kann im Dungeon Manager 28 verschiedene Artefakte mit eigenen Illustrationen an Helden übergeben.",
+				"Schriftrollen lassen sich ebenfalls als Fund übergeben: 16 Arten mit einem begrenzten Vorrat nach den Karten der Gruppe.",
+				"Auch das Elixier ist als einmaliger Fund verfügbar. Artefakte und Schriftrollen zeigen an, wie viele Karten noch übrig sind."
+			],
+			"items_en": [
+				"The game master can give heroes 28 different artifacts with their own illustrations in the Dungeon Manager.",
+				"Scrolls can also be handed out as finds: 16 types with a limited supply based on the group's cards.",
+				"The Elixir is also available as a unique find. Artifacts and scrolls show how many cards remain."
+			]
+		},
+		{
+			"id": "2026-11-19",
+			"date": "19.11.2026",
+			"title_de": "Funde und Soundboard im Dungeon Manager",
+			"title_en": "Finds and soundboard in the Dungeon Manager",
+			"items_de": [
+				"Über das Geschenk-Symbol an einem Helden kann die Spielleitung gefundene Ausrüstung und Tränke direkt übergeben.",
+				"Mit „Zerstören“ lassen sich Gegenstände eines Helden entfernen, etwa nach einem Rost-Zauber.",
+				"Bis zu acht Soundpads sind direkt im Dungeon Manager erreichbar. Im Soundboard wählst du sie mit „Im Pult zeigen“ aus.",
+				"Die Heldenliste hat mehr Platz; das Monsterraster nimmt nur die benötigte Höhe ein. Beim Bearbeiten eines Soundpads bleibt das gespeicherte Icon erhalten."
+			],
+			"items_en": [
+				"The gift icon beside a hero lets the game master hand over found equipment and potions directly.",
+				"Use “Destroy” to remove a hero's items, for example after a Rust spell.",
+				"Up to eight sound pads are available directly in the Dungeon Manager. Select them using “Show on GM desk” in the soundboard.",
+				"The hero list has more room; the monster grid uses only the height it needs. Editing a sound pad preserves its saved icon."
+			]
+		},
+		{
+			"id": "2026-11-18",
+			"date": "18.11.2026",
+			"title_de": "Totenbeschwörer und Ruhmeshalle",
+			"title_en": "Necromancer and Hall of Fame",
+			"items_de": [
+				"Der Totenbeschwörer hat jetzt seine 9 Zauber. Statt Zauberplätzen bestimmt seine angelegte Ausrüstung, welche er wirken kann.",
+				"Neue Ausrüstung nur für ihn: Knochensichel, Knochenschild, Ritualdolch und Leichensense. Sie gibt es nicht im Laden und sie lässt sich nicht verkaufen.",
+				"Fertigkeiten im Heldenbogen: Knochenlegion, Dunkler Kommandant und Seelenbindung.",
+				"Im Abenteuer: Diener beschwören und ihre Körperkraft zählen, für jedes besiegte Monster eine Seele ernten.",
+				"Auf dem Friedhof schmiedet er mit Seelen neue Ausrüstung oder erlernt Fertigkeiten.",
+				"Lange Zaubernamen werden auf den Kacheln jetzt sauber getrennt.",
+				"Ruhmeshalle auf dem Friedhof: Gefallene Helden bekommen einen Grabstein mit Inschrift, Lebensdaten und Ausrüstung. Für alle sichtbar."
+			],
+			"items_en": [
+				"The Necromancer now has his 9 spells. Instead of spell slots, his equipped items decide which ones he can cast.",
+				"New equipment just for him: Bone Sickle, Bone Shield, Ritual Dagger and Corpse Scythe. It is not sold in the shop and cannot be sold.",
+				"Skills on the hero sheet: Bone Legion, Dark Commander and Soul Bond.",
+				"During adventures: summon minions and track their Body Points, harvest a soul for every monster defeated.",
+				"At the graveyard he forges new equipment or learns skills with souls.",
+				"Long spell names on the tiles are now hyphenated properly.",
+				"Hall of fame at the graveyard: fallen heroes get a gravestone with epitaph, life dates and equipment. Visible to everyone."
+			]
+		},
+		{
+			"id": "2026-11-17",
+			"date": "17.11.2026",
+			"title_de": "Eigene Icons und Feinschliff",
+			"title_en": "Custom icons and polish",
+			"items_de": [
+				"Neuer Startbildschirm: Weg zur Burg in der Abenddämmerung, Anmeldung direkt auf dem Bild, Ladefortschritt als Sterne. Das Bild lebt: Flaggen wehen, Laternen flackern, Glühwürmchen schweben. Neuigkeiten jetzt unten über „Version · Neuigkeiten“.",
+				"Eigene Icons im Menü, bei den Zauberschulen, im Abenteuer und in den Läden.",
+				"Meldungen erscheinen jetzt oben rechts und verdecken nichts mehr.",
+				"Körperkraft kann im Abenteuer unter 0 fallen.",
+				"Jeder Held trägt höchstens 5 Tränke.",
+				"Schriftrollen lassen sich im Inventar verkaufen.",
+				"Läden: Es gilt immer höchstens ein Ereignis gleichzeitig.",
+				"Fällt das Netz aus, zeigt die App oben rechts „Keine Verbindung“; ist es zurück, lädt sie Laden und Inventar neu.",
+				"Auf dem Tablet schaut der Händler im Laden wieder über die Karte.",
+				"Spielleitung: Gold eines Helden lässt sich jetzt auch abziehen, nicht nur Beute hinzufügen.",
+				"Ereignisse vorlesen: Pause und Fortsetzen an derselben Stelle."
+			],
+			"items_en": [
+				"New start screen: road to the castle at dusk, sign-in right on the picture, loading progress as stars. The picture comes alive: flags wave, lanterns flicker, fireflies drift. News now at the bottom under “Version · What's new”.",
+				"Custom icons in the menu, for spell schools, during adventures and in the shops.",
+				"Messages now appear at the top right and no longer cover anything.",
+				"Body Points can drop below 0 during an adventure.",
+				"Each hero carries at most 5 potions.",
+				"Scrolls can be sold from the inventory.",
+				"Shops: at most one event applies at a time.",
+				"If the connection drops, the app shows “No connection” at the top right; once it is back, shop and inventory reload.",
+				"On tablets the shopkeeper peeks over the card again.",
+				"Game master: a hero's gold can now also be reduced, not only increased with loot.",
+				"Event read-aloud: pause and resume at the same spot."
+			]
+		},
+		{
+			"id": "2026-11-16",
+			"date": "16.11.2026",
+			"title_de": "Abenteuer, Zauber und Kirche",
+			"title_en": "Adventures, spells and the church",
+			"items_de": [
+				"Neuer Bereich „Abenteuer“: Körperkraft, Intelligenz, Tränke, Ladungen und Neuwürfe während der Quest.",
+				"Zauberbuch mit allen Zaubern der Gruppe und Zauberplätzen (Zauberer 9, andere 3).",
+				"Kirche: Schriftrollen kaufen und als Zauberer oder Elf neue Zauberschulen lernen.",
+				"Ausrüstung direkt an der Karte anlegen, Kauf 10 Sekunden lang zurücknehmen.",
+				"Jeder neue Held startet mit 300 Gold."
+			],
+			"items_en": [
+				"New “Adventure” area: Body and Mind Points, potions, charges and rerolls during the quest.",
+				"Spellbook with all of the group's spells and spell slots (wizard 9, others 3).",
+				"Church: buy scrolls and, as wizard or elf, learn new spell schools.",
+				"Equip gear right at the card, undo a purchase within 10 seconds.",
+				"Every new hero starts with 300 gold."
+			]
+		},
+		{
+			"id": "2026-11-15",
+			"date": "bis 15.11.2026",
+			"title_de": "Stadt, Läden und Helden",
+			"title_en": "Town, shops and heroes",
+			"items_de": [
+				"Stadtkarte mit Schmied, Alchemist und weiteren Gebäuden.",
+				"Läden mit Kartenregal, Favoriten und Preisaktionen.",
+				"Heldenbogen mit Ausrüstung, Effekten und Tränken; Partys und Spielleiter-Werkzeuge."
+			],
+			"items_en": [
+				"Town map with blacksmith, alchemist and further buildings.",
+				"Shops with card shelf, favourites and price events.",
+				"Hero sheet with equipment, effects and potions; parties and game master tools."
+			]
+		}
+	]
+}

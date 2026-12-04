@@ -14,27 +14,104 @@
       color: #f3e9d2; font: 1.1rem system-ui; }
     #game { position: absolute; top: env(safe-area-inset-top); left: env(safe-area-inset-left);
       right: env(safe-area-inset-right); bottom: env(safe-area-inset-bottom); overflow: hidden; }
-    #startup { padding: 2rem; background: #211b16; }
+    #startup { padding: 2rem; background: #211b16; line-height: 1.5; }
+    #startup p { margin: 0 0 1rem; }
+    #startup .detail { font-size: .85rem; color: #c9b99a; overflow-wrap: anywhere; white-space: pre-line; }
+    #startup a, #startup button { color: #f0c75e; font: inherit; }
+    #startup button { background: #3a2c1f; border: 1px solid #a9824f; border-radius: .5rem; padding: .6rem 1rem;
+      margin: 0 .5rem .5rem 0; }
+    #startup .help { font-size: .9rem; }
   </style>
 </head>
 <body>
-  <main id="game"><p id="startup" role="status">HeroQuest wird geladen …</p></main>
+  <main id="game"><div id="startup" role="status"><p id="status">HeroQuest wird geladen …</p><p class="help"><a id="diag" href="./diag.html">Startet nicht? Zur Diagnose</a></p></div></main>
   <script>
-    const statusText = document.getElementById("startup");
-    const english = (localStorage.getItem("language") || navigator.language).startsWith("en");
+    const statusText = document.getElementById("status");
+    const box = document.getElementById("startup");
+    let english = false;
+    try { english = (localStorage.getItem("language") || navigator.language).startsWith("en"); } catch (_) {}
+    const t = (de, en) => english ? en : de;
     document.documentElement.lang = english ? "en" : "de";
-    if (english) statusText.textContent = "Loading HeroQuest …";
-    // Small Wasm module declaring an empty GC struct.
-    const gc = Uint8Array.of(0,97,115,109,1,0,0,0,1,3,1,95,0);
-    if (window.WebAssembly && WebAssembly.validate(gc)) {
+    statusText.textContent = t("HeroQuest wird geladen …", "Loading HeroQuest …");
+    document.getElementById("diag").textContent = t("Startet nicht? Zur Diagnose", "Not starting? Open diagnostics");
+
+    // Startprotokoll (nur auf diesem Gerät): Bricht ein Start ab, etwa weil iOS den Tab wegen Speichermangel
+    // beendet, bleibt sonst nur eine weiße Seite. Beim nächsten Öffnen erklärt die Seite das, statt es erneut
+    // blind zu versuchen. Die Diagnose-Seite liest dieselben Einträge.
+    const store = {
+      get(key) { try { return JSON.parse(localStorage.getItem(key)); } catch (_) { return null; } },
+      set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch (_) {} },
+      remove(key) { try { localStorage.removeItem(key); } catch (_) {} },
+    };
+    let started = false;
+    function showProblem(message, detail) {
+      if (started || !document.body.contains(box)) return;
+      statusText.textContent = message;
+      let extra = box.querySelector(".detail");
+      if (detail) {
+        if (!extra) { extra = document.createElement("p"); extra.className = "detail"; statusText.after(extra); }
+        extra.textContent = detail;
+      }
+    }
+    function remember(error) {
+      // Safari lässt die Meldung im Stack weg: Name und Meldung zuerst, dann die ersten Stack-Zeilen.
+      const head = error && error.message ? (error.name || "Error") + ": " + error.message : String(error);
+      const stack = error && error.stack ? String(error.stack).split("\n").slice(0, 3).join("\n") : "";
+      const text = (stack ? head + "\n" + stack : head).slice(0, 600);
+      store.set("hq_start_error", { at: new Date().toISOString(), text, phase: started ? "running" : "loading" });
+      return text;
+    }
+    window.addEventListener("error", event => {
+      const text = remember(event.error || event.message);
+      showProblem(t("HeroQuest konnte nicht starten.", "HeroQuest could not start."), text);
+    });
+    window.addEventListener("unhandledrejection", event => {
+      const text = remember(event.reason);
+      showProblem(t("HeroQuest konnte nicht starten.", "HeroQuest could not start."), text);
+    });
+
+    function load() {
+      store.set("hq_start", { at: Date.now(), ok: false });
+      // Neu laden, wegnavigieren oder schließen ist kein Abbruch; nur ein Absturz lässt den Eintrag stehen.
+      window.addEventListener("pagehide", () => { const now = store.get("hq_start"); if (now && !now.ok) store.remove("hq_start"); });
+      // Kotlin entfernt #startup, sobald die App läuft. Hält sie danach 10 s durch, gilt der Start als gelungen.
+      new MutationObserver((_, observer) => {
+        if (document.body.contains(box)) return;
+        observer.disconnect(); started = true;
+        setTimeout(() => store.set("hq_start", { at: Date.now(), ok: true }), 10000);
+      }).observe(document.getElementById("game"), { childList: true });
+      setTimeout(() => showProblem(t("HeroQuest lädt ungewöhnlich lange. Bei schlechtem Netz kann das dauern (etwa 5 MB).",
+        "HeroQuest is taking unusually long. On a slow network this can take a while (about 5 MB)."), null), 30000);
       const bundle = document.createElement("script");
       bundle.src = "./heroquest.js";
-      bundle.onerror = () => { statusText.textContent = english ? "Could not load HeroQuest. Please reload the page." : "Laden fehlgeschlagen. Bitte lade die Seite erneut."; };
+      bundle.onerror = () => { remember("heroquest.js could not be loaded");
+        showProblem(t("Laden fehlgeschlagen. Bitte lade die Seite erneut.", "Could not load HeroQuest. Please reload the page."), null); };
       document.head.append(bundle);
-    } else {
-      statusText.textContent = english ? "HeroQuest requires Safari on iOS 18.2 or later." : "HeroQuest benötigt auf dem iPhone Safari ab iOS 18.2.";
     }
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+
+    // Small Wasm module declaring an empty GC struct.
+    const gc = Uint8Array.of(0,97,115,109,1,0,0,0,1,3,1,95,0);
+    let gcSupported = false;
+    try { gcSupported = !!window.WebAssembly && WebAssembly.validate(gc); } catch (_) {}
+    const last = store.get("hq_start");
+    if (!gcSupported) {
+      statusText.textContent = window.WebAssembly
+        ? t("HeroQuest benötigt auf dem iPhone Safari ab iOS 18.2.", "HeroQuest requires Safari on iOS 18.2 or later.")
+        : t("Dieser Browser hat WebAssembly ausgeschaltet (z. B. Blockierungsmodus). HeroQuest benötigt es.",
+            "This browser has WebAssembly turned off (e.g. Lockdown Mode). HeroQuest needs it.");
+    } else if (last && last.ok === false && Date.now() - last.at < 10 * 60 * 1000) {
+      // Der letzte Start vor weniger als 10 Minuten kam nicht an (Seite abgestürzt oder geschlossen).
+      statusText.textContent = t(
+        "Der letzte Start ist abgebrochen. Oft fehlt dem iPhone Speicher: Schließe andere Safari-Tabs und Apps und starte dann neu.",
+        "The last start was interrupted. The iPhone is often short on memory: close other Safari tabs and apps, then start again.");
+      const again = document.createElement("button");
+      again.textContent = t("Erneut starten", "Start again");
+      again.onclick = () => { again.remove(); statusText.textContent = t("HeroQuest wird geladen …", "Loading HeroQuest …"); load(); };
+      statusText.after(again);
+    } else {
+      load();
+    }
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
   </script>
 </body>
 </html>

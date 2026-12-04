@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#110d0a">
+  <title>HeroQuest Diagnose</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #110d0a; color: #f3e9d2; font: 1rem system-ui; line-height: 1.45;
+      padding: max(1rem, env(safe-area-inset-top)) 1rem 2rem; }
+    h1 { font-size: 1.3rem; margin: 0 0 .25rem; }
+    .intro { color: #c9b99a; font-size: .9rem; margin: 0 0 1rem; }
+    table { width: 100%; border-collapse: collapse; background: #211b16; border-radius: .5rem; overflow: hidden; }
+    td { padding: .5rem .6rem; border-top: 1px solid #3a2c1f; vertical-align: top; font-size: .9rem; overflow-wrap: anywhere; }
+    td:first-child { width: 1.6rem; font-weight: 700; }
+    td:nth-child(2) { width: 38%; color: #c9b99a; }
+    .ok { color: #8fc47a; } .bad { color: #e5735f; } .warn { color: #f0c75e; } .wait { color: #8c7b62; }
+    a, button { color: #f0c75e; font: inherit; }
+    button { background: #3a2c1f; border: 1px solid #a9824f; border-radius: .5rem; padding: .6rem 1rem; margin: 1rem .5rem 0 0; }
+    #verdict { margin: 1rem 0; padding: .75rem; border-radius: .5rem; background: #2c2219; }
+  </style>
+</head>
+<body>
+  <h1 id="title">HeroQuest – Diagnose</h1>
+  <p class="intro" id="intro">Mach einen Screenshot dieser Seite und schick ihn an den Spielleiter. Es werden keine Daten verschickt.</p>
+  <div id="verdict" role="status">…</div>
+  <table><tbody id="rows"></tbody></table>
+  <button id="copy">Als Text kopieren</button><a id="back" href="./">Zurück zu HeroQuest</a>
+  <script>
+    let english = false;
+    try { english = (localStorage.getItem("language") || navigator.language).startsWith("en"); } catch (_) {}
+    const t = (de, en) => english ? en : de;
+    document.documentElement.lang = english ? "en" : "de";
+    document.getElementById("title").textContent = t("HeroQuest – Diagnose", "HeroQuest – Diagnostics");
+    document.getElementById("intro").textContent = t(
+      "Mach einen Screenshot dieser Seite und schick ihn an den Spielleiter. Es werden keine Daten verschickt.",
+      "Take a screenshot of this page and send it to your game master. No data is sent anywhere.");
+    document.getElementById("copy").textContent = t("Als Text kopieren", "Copy as text");
+    document.getElementById("back").textContent = t("Zurück zu HeroQuest", "Back to HeroQuest");
+
+    const rows = document.getElementById("rows");
+    const results = [];
+    const marks = { ok: "✓", bad: "✗", warn: "!", info: "·", wait: "…" };
+    function row(label) {
+      const tr = document.createElement("tr");
+      tr.innerHTML = "<td class='wait'>…</td><td></td><td></td>";
+      tr.children[1].textContent = label;
+      rows.append(tr);
+      const entry = { label, state: "wait", text: "" };
+      results.push(entry);
+      return (state, text) => {
+        entry.state = state; entry.text = text;
+        tr.children[0].className = state; tr.children[0].textContent = marks[state];
+        tr.children[2].textContent = text;
+      };
+    }
+    const store = key => { try { return JSON.parse(localStorage.getItem(key)); } catch (_) { return undefined; } };
+    const mb = bytes => (bytes / 1048576).toFixed(1).replace(".", english ? "." : ",") + " MB";
+    const fail = e => String(e && (e.message || e) || e).slice(0, 300);
+    // Ohne Zeitlimit hinge die Diagnose, wenn Netz, VPN oder Filter Anfragen still verschlucken.
+    async function fetchWithin(url, options, seconds) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), seconds * 1000);
+      try { return await fetch(url, { ...options, signal: controller.signal }); }
+      catch (e) { throw controller.signal.aborted ? new Error(t(`keine Antwort nach ${seconds} s`, `no answer after ${seconds} s`)) : e; }
+      finally { clearTimeout(timer); }
+    }
+
+    async function run() {
+      const ua = navigator.userAgent;
+      const ios = /(?:iPhone|iPad|iPod).*? OS (\d+)[_.](\d+)(?:[_.](\d+))?/.exec(ua);
+      const iosVersion = ios ? [ios[1], ios[2], ios[3]].filter(Boolean).join(".") : null;
+      const safari = /Version\/([\d.]+)/.exec(ua);
+      row(t("Gerät / Browser", "Device / browser"))("info", ua);
+      // Die iOS-Nummer in der Browser-Kennung ist seit iOS 26 eingefroren und taugt nicht zur Prüfung.
+      // Maßgeblich ist die Safari-Version (bis iOS 18 gleich der iOS-Version, danach 26, 27 …).
+      if (iosVersion) row(t("iOS laut Browser", "iOS per browser"))("info", iosVersion);
+      if (safari) {
+        const [major, minor] = safari[1].split(".").map(Number);
+        const recent = major > 18 || (major === 18 && (minor || 0) >= 2);
+        row("Safari")(recent ? "ok" : "bad", safari[1] +
+          (recent ? "" : t(" – HeroQuest braucht Safari 18.2 oder neuer (iOS aktualisieren)", " – HeroQuest needs Safari 18.2 or later (update iOS)")));
+      }
+      const standalone = navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+      row(t("Gestartet als", "Started as"))("info", standalone
+        ? t("App vom Home-Bildschirm", "Home Screen app") : t("Browser-Tab", "Browser tab"));
+
+      const wasm = row("WebAssembly");
+      let gc = false;
+      if (!window.WebAssembly) wasm("bad", t("ausgeschaltet (Blockierungsmodus oder Einstellung)", "turned off (Lockdown Mode or a setting)"));
+      else {
+        wasm("ok", t("vorhanden", "available"));
+        try { gc = WebAssembly.validate(Uint8Array.of(0,97,115,109,1,0,0,0,1,3,1,95,0)); } catch (_) {}
+        row("WebAssembly GC")(gc ? "ok" : "bad", gc ? t("unterstützt", "supported")
+          : t("fehlt – Safari ab iOS 18.2 nötig", "missing – needs Safari on iOS 18.2+"));
+      }
+
+      const gl = row("WebGL 2");
+      try {
+        const context = document.createElement("canvas").getContext("webgl2");
+        gl(context ? "ok" : "bad", context ? (context.getParameter(context.VERSION) || t("verfügbar", "available"))
+          : t("nicht verfügbar", "not available"));
+      } catch (e) { gl("bad", fail(e)); }
+
+      const storage = row(t("Speicher im Browser", "Browser storage"));
+      try { localStorage.setItem("hq_diag", "1"); localStorage.removeItem("hq_diag"); storage("ok", "localStorage OK"); }
+      catch (e) { storage("bad", fail(e)); }
+
+      const last = store("hq_start");
+      const lastRow = row(t("Letzter Start", "Last start"));
+      if (!last) lastRow("info", t("noch keiner auf diesem Gerät", "none on this device yet"));
+      else lastRow(last.ok ? "ok" : "warn", new Date(last.at).toLocaleString() + " · " + (last.ok
+        ? t("gelungen", "succeeded")
+        : t("abgebrochen (Seite abgestürzt oder geschlossen, oft Speichermangel)", "interrupted (page crashed or closed, often low memory)")));
+      const error = store("hq_start_error");
+      if (error) row(t("Letzter Fehler", "Last error"))(error.phase === "loading" ? "bad" : "warn",
+        new Date(error.at).toLocaleString() + " · " + error.text);
+
+      // Das App-Paket wirklich laden und übersetzen: deckt Netz, Filter und fehlende Wasm-Fähigkeiten auf.
+      const bundle = row(t("App-Paket laden", "Load app bundle"));
+      let wasmFiles = [];
+      try {
+        const started = performance.now();
+        const response = await fetchWithin("./heroquest.js", { cache: "no-store" }, 30);
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        const script = await response.text();
+        wasmFiles = [...new Set(script.match(/[0-9a-f]{20}\.wasm/g) || [])];
+        bundle("ok", `heroquest.js ${mb(script.length)} · ${Math.round(performance.now() - started)} ms`);
+      } catch (e) { bundle("bad", fail(e)); }
+      for (const file of wasmFiles) {
+        const line = row(file);
+        line("wait", t("lädt …", "loading …"));
+        try {
+          const started = performance.now();
+          const response = await fetchWithin("./" + file, { cache: "no-store" }, 60);
+          if (!response.ok) throw new Error("HTTP " + response.status);
+          const bytes = await response.arrayBuffer();
+          const loaded = performance.now();
+          if (window.WebAssembly) await WebAssembly.compile(bytes);
+          line("ok", `${mb(bytes.byteLength)} · ${t("geladen", "loaded")} ${Math.round(loaded - started)} ms · ` +
+            `${t("übersetzt", "compiled")} ${Math.round(performance.now() - loaded)} ms`);
+        } catch (e) { line("bad", fail(e)); }
+      }
+
+      const server = row(t("Spielserver", "Game server"));
+      try {
+        const started = performance.now();
+        // Nur Erreichbarkeit (ohne CORS-Antwort lesbar): scheitert die Anfrage, blockiert Netz, VPN oder Filter.
+        await fetchWithin("https://cloud.appwrite.io/v1/health/version", { cache: "no-store", mode: "no-cors" }, 10);
+        server("ok", `${t("erreichbar", "reachable")} · ${Math.round(performance.now() - started)} ms`);
+      } catch (e) { server("bad", t("nicht erreichbar (Netz, VPN oder Filter): ", "not reachable (network, VPN or filter): ") + fail(e)); }
+
+      const verdict = document.getElementById("verdict");
+      const bad = results.filter(r => r.state === "bad").map(r => r.label);
+      if (bad.length) verdict.textContent = t("Problem gefunden: ", "Problem found: ") + bad.join(", ");
+      else if (last && !last.ok) verdict.textContent = t(
+        "Alles unterstützt, aber der letzte Start brach ab. Meist fehlt Speicher: andere Tabs und Apps schließen, Safari neu starten, erneut versuchen.",
+        "Everything is supported, but the last start was interrupted. Usually memory is short: close other tabs and apps, restart Safari, try again.");
+      else verdict.textContent = t("Keine Probleme gefunden.", "No problems found.");
+      verdict.dataset.done = "1";
+    }
+
+    document.getElementById("copy").onclick = async () => {
+      const text = results.map(r => `${marks[r.state]} ${r.label}: ${r.text}`).join("\n");
+      try { await navigator.clipboard.writeText(text); document.getElementById("copy").textContent = t("Kopiert", "Copied"); }
+      catch (_) { prompt(t("Text kopieren:", "Copy text:"), text); }
+    };
+    run().catch(e => { document.getElementById("verdict").textContent = fail(e); });
+  </script>
+</body>
+</html>
