@@ -1,6 +1,18 @@
 {
 	"entries": [
 		{
+			"id": "2026-12-04c",
+			"date": "04.12.2026",
+			"title_de": "Browser: weiße Seite auf dem iPhone behoben",
+			"title_en": "Browser: blank page on iPhone fixed",
+			"items_de": [
+				"Behoben: Mit Safari 27.2 (iPhone, iPad und Mac) blieb HeroQuest im Browser eine weiße Seite. Ein Fehler in dieser Safari-Version ließ die App nichts zeichnen; HeroQuest umgeht ihn jetzt. Lade die Seite einmal neu."
+			],
+			"items_en": [
+				"Fixed: With Safari 27.2 (iPhone, iPad and Mac), HeroQuest stayed a blank white page in the browser. A bug in this Safari version kept the app from drawing anything; HeroQuest now works around it. Reload the page once."
+			]
+		},
+		{
 			"id": "2026-12-04b",
 			"date": "04.12.2026",
 			"title_de": "Browser: Hilfe, wenn HeroQuest nicht startet",
